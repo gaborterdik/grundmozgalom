@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRUND 2026 összefoglaló és esettanulmány</title>
+<meta name="claude:search" content="Egy miskolci közösségi sportegyesület nyilvános 2026-os összefoglalója és esettanulmánya: mérföldkövek, eredmények, tanulságok, fotók és videó, sajtómegjelenések, városi sportkataszter, digitális pályarendszer, koncepciós javaslat, pénzügyi elszámolás és adományozás. Lakótelepi sportpálya légifotójával nyit, letisztult fehér és világosszürke szekciókkal, mentazöld kiemelésekkel.">
+<link rel="preload" href="fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(fonts/Archivo.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --ink:#161B21;--g800:#242B32;--g700:#3A424A;--g600:#4D545C;--g500:#6B737B;--g400:#949BA2;--g200:#D8DBDE;--g100:#EBEDEE;--g50:#FBFBFB;
+  --p950:#06301A;--p900:#0A4725;--p700:#187C40;--p600:#229B52;--mint:#53D183;--p200:#88DDA9;--p100:#C0EDD1;--p50:#E7F8EE;
+  --line:#E2E5E7;--r:12px;--pad:clamp(20px,4vw,40px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--g700);background:#fff}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;color:var(--ink);font-weight:600;letter-spacing:-.015em;line-height:1.1}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:var(--pad)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.lbl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--p700)}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:64px;max-width:1320px}
+nav b img{width:92px;height:auto}
+nav .links{display:flex;gap:2px;flex:1;overflow-x:auto;scrollbar-width:none}
+nav .links::-webkit-scrollbar{display:none}
+nav .links a{flex:none;text-decoration:none;font-size:14px;font-weight:500;color:var(--g600);padding:8px 10px;border-radius:8px;white-space:nowrap}
+nav .links a:hover{background:var(--g100);color:var(--ink)}
+nav .cta{flex:none;text-decoration:none;background:var(--mint);color:var(--ink);font-weight:600;font-size:15px;padding:10px 18px;border-radius:999px}
+nav .cta:hover{background:var(--p200)}
+
+/* HERO */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--g800);color:#fff}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(22,27,33,.35) 0%,rgba(22,27,33,0) 30%,rgba(22,27,33,.25) 55%,rgba(22,27,33,.82) 100%)}
+.hero-in{max-width:1320px;min-height:clamp(560px,86vh,820px);display:flex;flex-direction:column;justify-content:flex-end;padding-top:32px;padding-bottom:clamp(40px,6vw,72px)}
+.hero-logo{width:76px;height:auto;position:absolute;top:32px}
+.hero-k{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--p100);margin-bottom:16px}
+.hero h1{color:#fff;font-weight:700;font-size:clamp(44px,7vw,100px);line-height:1;letter-spacing:-.02em;max-width:none;margin-bottom:24px}
+.hero-p{font-size:clamp(17px,1.6vw,20px);line-height:1.5;max-width:50ch;color:#EBEDEE;margin-bottom:32px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero-btns a{text-decoration:none;font-weight:600;font-size:16px;padding:14px 24px;border-radius:999px}
+.b1{background:var(--mint);color:var(--ink)}
+.b1:hover{background:var(--p200)}
+.b2{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.b2:hover{background:rgba(255,255,255,.12)}
+
+/* KPI */
+.kpis{background:#fff;border-bottom:1px solid var(--line)}
+.krow{max-width:1200px;margin:0 auto;padding:40px var(--pad);display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.k{padding:0 28px;border-left:1px solid var(--line)}
+.k:first-child{border-left:0;padding-left:0}
+.k strong{display:block;font-size:clamp(20px,2vw,26px);font-weight:600;line-height:1.15;letter-spacing:-.015em;color:var(--ink);margin-bottom:8px}
+.k strong::before{content:"";display:block;width:24px;height:4px;border-radius:2px;background:var(--mint);margin-bottom:16px}
+.k span{font-size:15px;line-height:1.45;color:var(--g500)}
+
+/* SZEKCIÓK */
+.band{padding-block:clamp(72px,9vw,120px);position:relative}
+#helyzet,#hatas,#sajto,#digitalis,#penzugy{background:var(--g100)}
+.wing{display:none!important}
+.floor{max-width:1200px;margin:0 auto 24px;padding-inline:var(--pad);display:flex;align-items:center;gap:12px}
+.floor b{display:inline-grid;place-items:center;min-width:44px;height:44px;padding:0 10px;border-radius:10px;background:var(--ink);color:var(--mint);font-weight:500;font-size:19px;font-variant-numeric:tabular-nums}
+.floor span{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--g500)}
+.band h2{font-size:clamp(32px,4vw,48px);font-weight:600;line-height:1.08;letter-spacing:-.015em;max-width:22ch;margin-bottom:20px}
+.lead{font-size:clamp(17px,1.5vw,19px);line-height:1.6;color:var(--g600);max-width:64ch;margin-bottom:48px}
+.band h3{font-size:21px}
+.gh{font-size:22px;margin:0 0 20px}
+.card,.root2,.pyr-wrap>div:last-child,.impact-q>div,.press,.dgp,.fin .scroll,.don,.tl,.fc,.fcard{background:#fff;border:1px solid var(--line);border-radius:var(--r)}
+
+/* 10 – ÉV */
+#ev .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0 72px;align-items:start}
+#ev h2,#ev .lead{grid-column:1}
+#ev .lead{margin-bottom:0}
+#ev .chips{grid-column:2;grid-row:1/span 2;display:grid;gap:12px}
+.chips span{display:block;padding:20px 24px;background:var(--g100);border-radius:var(--r);font-size:15px;color:var(--g600);line-height:1.45}
+.chips b{display:block;font-size:17px;font-weight:600;color:var(--ink);margin-bottom:4px}
+
+/* 9 – HELYZET */
+.hz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:start}
+.hz .lead{margin-bottom:24px}
+.hzl,.dgl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.hzl li,.dgl li{position:relative;padding-left:22px;color:var(--g600);line-height:1.5}
+.hzl li::before,.dgl li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--mint)}
+.hzl b,.dgl b{color:var(--ink);font-weight:600}
+.root2{padding:32px}
+.root2 h3{margin-bottom:12px}
+.root2 p{padding:14px 0;border-top:1px solid var(--line);color:var(--g600);line-height:1.5}
+.root2 p b{display:block;color:var(--ink);font-weight:600}
+.pyr-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:center;margin-top:64px}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:6px}
+.pyr div{width:var(--w);text-align:center;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 10px;font-size:14px;font-weight:500;color:var(--g600);line-height:1.3}
+.pyr div.base{background:var(--mint);border-color:var(--mint);color:var(--ink);font-weight:600;font-size:15px;padding:16px 10px}
+.pyr small{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--p950);margin-top:4px}
+.pyr-wrap>div:last-child{padding:32px}
+.pyr-wrap>div:last-child h3{margin-bottom:10px}
+
+/* 8 – IDŐVONAL */
+.tl{list-style:none;margin:0;padding:8px 0;max-width:960px}
+.tl li{display:grid;grid-template-columns:150px 24px minmax(0,1fr);gap:0 20px;padding:22px 32px 22px 24px;position:relative}
+.tl li+li{border-top:1px solid var(--line)}
+.tl time{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--p700);text-align:right;padding-top:4px;line-height:1.4}
+.tl .dot{width:12px;height:12px;border-radius:50%;background:var(--mint);margin:6px auto 0;box-shadow:0 0 0 4px var(--g100)}
+.tl li.next .dot{background:var(--ink);box-shadow:0 0 0 4px var(--g100)}
+.tl li.next{background:var(--g50);border-radius:0 0 var(--r) var(--r)}
+.tl h3{font-size:18px;margin-bottom:6px}
+.tl p{font-size:16px;line-height:1.55;color:var(--g600);max-width:66ch}
+.attb{display:inline-flex;align-items:center;gap:8px;min-height:40px;margin-top:14px;padding:0 18px;border-radius:999px;border:0;background:var(--mint);color:var(--ink);font:600 14px/1.2 Archivo,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s}
+.attb:hover{background:var(--p200)}
+
+/* 7 – HATÁS */
+.impact-q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.impact-q>div{padding:32px}
+.impact-q h3{margin-bottom:12px}
+.impact-q h3::before{content:"";display:block;width:24px;height:4px;border-radius:2px;background:var(--mint);margin-bottom:20px}
+.impact-q p{color:var(--g600)}
+
+/* 6 – KÉPEK */
+.gal2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gal2 figure{margin:0;position:relative;overflow:hidden;border-radius:var(--r);background:var(--g100)}
+.gal2 img{width:100%;height:100%;aspect-ratio:3/2;object-fit:cover}
+.gal2 figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;font-size:13px;font-weight:500;color:#fff;background:linear-gradient(0deg,rgba(22,27,33,.7),rgba(22,27,33,0))}
+#kepek .gal2:not(.fcg)>figure:first-child{grid-column:span 2;grid-row:span 2}
+#kepek .gal2:not(.fcg)>figure:first-child img{aspect-ratio:auto}
+.credit{font-size:14px;color:var(--g500);margin-top:12px}
+.fc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:48px;margin-top:72px;padding:40px;align-items:center}
+.fc-txt p{color:var(--g600)}
+.fc dl{margin:20px 0;display:grid}
+.fc dl div{display:grid;grid-template-columns:110px 1fr;gap:12px;border-top:1px solid var(--line);padding:10px 0}
+.fc dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--p700);padding-top:3px}
+.fc dd{margin:0;font-weight:500;color:var(--ink)}
+.fcg{grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}
+.fcg figure.w2{grid-column:1/-1}
+.fcg figure:not(.w2) img{aspect-ratio:4/5}
+
+/* 5 – SAJTÓ */
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:24px}
+.fcard{display:flex;flex-direction:column;gap:12px;text-decoration:none;padding:28px;transition:border-color .15s}
+.fcard:hover{border-color:var(--ink)}
+.fmeta{display:flex;gap:12px;align-items:baseline}
+.fmeta b{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--p700)}
+.fmeta time{margin-left:auto;font-size:14px;color:var(--g500)}
+.fcard strong{font-size:clamp(20px,2vw,26px);font-weight:600;line-height:1.2;letter-spacing:-.015em;color:var(--ink)}
+.fsum{font-size:16px;line-height:1.5;color:var(--g600)}
+.fgo{margin-top:auto;padding-top:8px;font-size:15px;font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--mint);text-decoration-thickness:2px;text-underline-offset:5px}
+.press{list-style:none;margin:0;padding:8px 0}
+.press li{display:grid;grid-template-columns:170px 110px minmax(0,1fr);gap:16px;padding:16px 28px;align-items:baseline}
+.press li+li{border-top:1px solid var(--line)}
+.press time{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--p700)}
+.press .src2{font-size:14px;color:var(--g500)}
+.press a{color:var(--ink);font-weight:500;line-height:1.45;text-decoration:none}
+.press a:hover{text-decoration:underline;text-decoration-color:var(--mint);text-decoration-thickness:2px;text-underline-offset:4px}
+
+/* 4 – PÁLYÁK */
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 16px}
+.pgrid figure{margin:0}
+.pgrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.pgrid figcaption{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding-top:10px;font-size:15px;font-weight:500;color:var(--ink);line-height:1.35}
+.pgrid figcaption span{flex:none;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--p700);background:var(--g100);padding:3px 8px;border-radius:999px}
+
+/* 3 – DIGITÁLIS */
+.dg{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px 80px;align-items:center}
+.dg .lead{margin-bottom:28px}
+.dgp{margin-top:36px;padding:28px 32px}
+.dgp h3{margin-bottom:8px}
+.dgp p{font-size:16px;color:var(--g600)}
+.dgo{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.dgo span{background:var(--g100);color:var(--ink);font-size:14px;font-weight:600;padding:6px 14px;border-radius:999px}
+.dg figure{margin:0;text-align:center}
+.dg figure img{width:100%;border-radius:28px;box-shadow:0 24px 48px rgba(22,27,33,.18)}
+.dg figcaption{font-size:14px;color:var(--g500);margin-top:16px}
+
+/* 2 – JAVASLAT */
+.jv-hero{position:relative;border-radius:var(--r);overflow:hidden}
+.jv-hero img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.jv-hero span{position:absolute;right:16px;bottom:16px;background:rgba(255,255,255,.92);color:var(--ink);font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px}
+.jv-sub{margin:56px 0 20px}
+.jv{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.jv figure{margin:0}
+.jv img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.jv figcaption{padding-top:14px}
+.jv figcaption b{display:block;font-size:16px;font-weight:600;color:var(--ink);line-height:1.3;margin-bottom:4px}
+.jv figcaption span{font-size:14px;color:var(--g600);line-height:1.45}
+.jv-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.jv-btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:#fff;font:600 15px/1.2 Archivo,sans-serif;cursor:pointer}
+.jv-btn:hover{background:var(--g700)}
+.jv-btn2{background:#fff;color:var(--ink)}
+.jv-btn2:hover{background:var(--g50)}
+.jv-note{font-size:15px;color:var(--g500);margin-top:20px;max-width:70ch}
+
+/* 1 – PÉNZÜGY */
+.fin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.fin h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:19px;margin-bottom:14px}
+.fin h3 span{font-weight:500;color:var(--p700);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fin .scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--g500);padding:14px 20px;border-bottom:1px solid var(--line)}
+td{padding:14px 20px;border-bottom:1px solid var(--line);color:var(--g600);line-height:1.4}
+tr:last-child td{border-bottom:0}
+.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500;color:var(--ink)}
+th.n{color:var(--g500);font-weight:600}
+.bal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.bal div{padding:22px 24px;border-left:1px solid var(--line)}
+.bal div:first-child{border-left:0}
+.bal span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--g500);margin-bottom:6px}
+.bal b{font-size:clamp(20px,2vw,26px);font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bal .acc{background:var(--mint)}
+.bal .acc span{color:var(--p950)}
+.src{font-size:14px;color:var(--g500);margin-top:16px;max-width:80ch}
+
+/* FÖLDSZINT – TÁMOGATÁS */
+#tamogass{background:var(--ink);color:var(--g200)}
+#tamogass .floor b{background:var(--mint);color:var(--ink)}
+#tamogass .floor span{color:var(--g400)}
+#tamogass .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 80px;align-items:start}
+#tamogass h2{color:#fff;max-width:14ch}
+#tamogass .lead{color:var(--g100);margin-bottom:20px}
+#tamogass .wrap>div:first-child>p:not(.lead){font-size:16px;color:var(--g400)}
+.don{background:#fff;border:0;color:var(--g700);padding:36px}
+.amts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:20px 0}
+.amts button{min-height:52px;border-radius:10px;border:1px solid var(--g200);background:#fff;color:var(--ink);font:600 16px Archivo,sans-serif;cursor:pointer}
+.amts button[aria-pressed=true]{background:var(--mint);border-color:var(--mint)}
+.don label{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--g500);margin-bottom:8px}
+.don input{width:100%;min-height:52px;border-radius:10px;border:1px solid var(--g200);background:#fff;color:var(--ink);font:500 17px Archivo,sans-serif;padding:0 16px}
+.what{font-size:15px;color:var(--g600);margin:16px 0;min-height:1.5em}
+.go{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:999px;background:var(--mint);color:var(--ink);font-weight:600;font-size:17px;text-decoration:none}
+.go[aria-disabled=true]{background:var(--g100);color:var(--g500);cursor:not-allowed}
+.don small{display:block;font-size:13px;color:var(--g500);margin-top:12px;text-align:center}
+
+/* LÁBLÉC */
+footer.band{background:var(--g800);color:var(--g400);padding-block:56px;border-top:1px solid rgba(255,255,255,.08)}
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+footer b{display:block;color:#fff;font-weight:600;margin-bottom:8px}
+footer p{font-size:15px;line-height:1.6}
+
+/* MELLÉKLET-NÉZŐ */
+#att{position:fixed;inset:0;z-index:50;background:rgba(12,16,20,.94);display:none;flex-direction:column;padding:max(16px,2vw)}
+#att.on{display:flex}
+.bar2{display:flex;gap:10px;align-items:center;justify-content:space-between;color:#fff;margin-bottom:12px;flex-wrap:wrap}
+.bar2 b{font-size:17px}
+.ctl{display:flex;gap:8px;flex-wrap:wrap}
+.ctl button,#att .ctl a{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff;font:500 15px Archivo,sans-serif;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+#slides{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;align-items:center}
+#slides img{flex:0 0 100%;max-height:100%;width:100%;object-fit:contain;scroll-snap-align:center;border-radius:8px}
+.cnt{color:var(--p100);font-size:14px;text-align:center;margin-top:8px}
+.pend{display:inline-block;background:var(--g100);border-radius:6px;padding:1px 8px;font-size:14px;font-weight:600}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* TABLET */
+@media (max-width:1000px){
+  .krow{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 0}
+  .k:nth-child(3){border-left:0;padding-left:0}
+  #ev .wrap,.hz,.pyr-wrap,.dg,.fc,#tamogass .wrap{grid-template-columns:1fr}
+  #ev .chips{grid-column:1;grid-row:auto;margin-top:40px;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .dg figure{max-width:300px;margin:0 auto}
+  .pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .jv{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .fin{grid-template-columns:1fr}
+  .bal{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bal div:nth-child(3){border-left:0}
+  .bal div:nth-child(n+3){border-top:1px solid var(--line)}
+  .feat{grid-template-columns:1fr}
+}
+/* MOBIL */
+@media (max-width:640px){
+  body{font-size:16px}
+  nav .wrap{height:56px;gap:12px}
+  nav b img{width:78px}
+  nav .cta{padding:8px 14px;font-size:14px}
+  .hero-in{min-height:88svh;padding-top:24px}
+  .hero-img{object-position:45% 60%}
+  .hero-logo{width:56px;top:24px}
+  .hero h1{font-size:clamp(40px,12vw,56px)}
+  .hero-p{font-size:16px;margin-bottom:24px}
+  .hero-btns a{flex:1;text-align:center;padding:13px 16px;font-size:15px}
+  .krow{padding-block:32px;gap:28px 16px}
+  .k,.k:first-child,.k:nth-child(3){border-left:0;padding:0}
+  .k strong{font-size:19px}
+  .k strong::before{margin-bottom:12px}
+  .k span{font-size:14px}
+  .floor b{min-width:40px;height:40px;font-size:17px}
+  .lead{margin-bottom:32px}
+  #ev .chips{grid-template-columns:1fr}
+  .root2,.pyr-wrap>div:last-child,.impact-q>div,.fcard{padding:24px}
+  .pyr div{font-size:13px;padding:10px 6px}
+  .tl li{grid-template-columns:12px minmax(0,1fr);gap:4px 16px;padding:20px}
+  .tl time{grid-column:2;grid-row:1;text-align:left;padding-top:0}
+  .tl .dot{grid-column:1;grid-row:1/span 2;margin-top:4px}
+  .tl .t{grid-column:2}
+  .impact-q{grid-template-columns:1fr;gap:12px}
+  .gal2{grid-template-columns:1fr 1fr;gap:8px}
+  #kepek .gal2:not(.fcg)>figure:first-child{grid-column:1/-1;grid-row:auto}
+  #kepek .gal2:not(.fcg)>figure:first-child img{aspect-ratio:3/2}
+  .gal2 img{aspect-ratio:1/1}
+  .gal2 figcaption{font-size:12px;padding:22px 10px 8px}
+  .fc{padding:24px;margin-top:48px;gap:28px}
+  .fc dl div{grid-template-columns:96px 1fr}
+  .press li{grid-template-columns:auto 1fr;gap:2px 12px;padding:16px 20px}
+  .press a{grid-column:1/-1}
+  .press .src2{text-align:right}
+  .pgrid{grid-template-columns:1fr 1fr;gap:20px 10px}
+  .pgrid figcaption{flex-direction:column;gap:6px;font-size:14px}
+  .jv-hero img{aspect-ratio:4/3}
+  .jv{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--pad) * -1);padding-inline:var(--pad);scrollbar-width:none}
+  .jv figure{scroll-snap-align:start}
+  .jv-btn{width:100%;justify-content:center;text-align:center;padding-block:10px}
+  td,th{padding:12px 14px}
+  .bal div{padding:16px}
+  .don{padding:24px}
+  footer .wrap{grid-template-columns:1fr}
+  }
+.fcard{overflow:hidden}
+.fimg{width:calc(100% + 56px);max-width:none;margin:-28px -28px 8px;aspect-ratio:2/1;object-fit:cover;object-position:center 25%;background:var(--ink)}
+@media (max-width:640px){.fimg{width:calc(100% + 48px);margin:-24px -24px 6px}}
+
+/* TANULSÁGOK */
+.tan{margin-top:96px;padding-top:72px;border-top:1px solid var(--g200)}
+.tan .lbl{margin-bottom:12px}
+.band .tan-h{font-size:clamp(30px,3.6vw,44px)}
+.chain{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:c}
+.chain li{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;counter-increment:c}
+.chain li::before{content:counter(c);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--mint);color:var(--ink);font-weight:600;margin-bottom:16px}
+.chain li+li::after{content:"";position:absolute;left:-17px;top:44px;width:14px;height:14px;border-top:2px solid var(--p700);border-right:2px solid var(--p700);transform:rotate(45deg)}
+.chain b{display:block;font-size:22px;font-weight:600;color:var(--ink);margin-bottom:8px;letter-spacing:-.015em}
+.chain span{font-size:16px;color:var(--g600);line-height:1.5}
+.chain-sum{margin:24px 0 0;font-size:clamp(20px,2vw,24px);font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.tan-proof{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:20px 48px;margin-top:56px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.tan-big strong{display:block;font-size:clamp(40px,5vw,60px);font-weight:600;letter-spacing:-.02em;color:var(--p700);line-height:1;margin-bottom:12px;font-variant-numeric:tabular-nums}
+.tan-big span{font-size:15px;color:var(--g600);line-height:1.5}
+.tan-proof ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.tan-proof li{color:var(--g600);line-height:1.55;padding-left:22px;position:relative}
+.tan-proof li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--mint)}
+.tan-proof li b{color:var(--ink);font-weight:600}
+.tan-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:20px}
+.tan-cards>div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.tan-cards h3{font-size:19px;margin-bottom:10px}
+.tan-cards h3::before{content:"";display:block;width:24px;height:4px;border-radius:2px;background:var(--mint);margin-bottom:18px}
+.tan-cards p{font-size:16px;color:var(--g600);line-height:1.55}
+.tan-next{margin-top:20px;background:var(--ink);color:var(--g200);border-radius:var(--r);padding:32px}
+.tan-next h3{color:#fff;margin-bottom:6px}
+.tan-next>p{color:var(--g400);font-size:15px;margin-bottom:20px}
+.tan-next dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.tan-next dl div{border-top:2px solid var(--mint);padding-top:14px}
+.tan-next dt{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:8px}
+.tan-next dd{margin:0;font-size:16px;line-height:1.5;color:var(--g100)}
+@media (max-width:1000px){.chain,.tan-cards,.tan-next dl{grid-template-columns:1fr}.chain li+li::after{left:40px;top:-15px;transform:rotate(135deg)}.tan-proof{grid-template-columns:1fr}}
+@media (max-width:640px){.tan{margin-top:64px;padding-top:48px}.chain li,.tan-cards>div,.tan-proof,.tan-next{padding:24px}}
+
+/* GRUND PIKNIK */
+.pk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:center;margin-bottom:20px}
+.pk-lead{font-size:clamp(22px,2.2vw,28px);font-weight:600;line-height:1.2;letter-spacing:-.015em;color:var(--ink);margin-bottom:16px}
+.pk-txt>p:not(.pk-lead){color:var(--g600);margin-bottom:20px}
+.pk-tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pk-tags li{background:var(--mint);color:var(--ink);font-size:14px;font-weight:600;padding:6px 14px;border-radius:999px}
+.pk-v{margin:0;border-radius:var(--r);overflow:hidden;background:var(--ink)}
+.pk-v video{display:block;width:100%;height:100%;object-fit:cover}
+.pk-v1{aspect-ratio:4/3}
+.pk-v2{aspect-ratio:9/16}
+.gal3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(150px,17vw,230px);gap:12px}
+.gal3 figure{margin:0;position:relative;overflow:hidden;border-radius:var(--r);background:var(--g100)}
+.gal3 img{width:100%;height:100%;object-fit:cover}
+.gal3 figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;font-size:13px;font-weight:500;color:#fff;background:linear-gradient(0deg,rgba(22,27,33,.7),rgba(22,27,33,0))}
+.gal3 .big{grid-column:span 2;grid-row:span 2}
+.gal3 .tall{grid-row:span 2}
+.gal3 .wide{grid-column:span 2}
+@media (max-width:1000px){.pk{grid-template-columns:1fr}}
+@media (max-width:640px){.gal3{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:8px}.gal3 figcaption{font-size:12px;padding:22px 10px 8px}.pk{gap:10px}}
+.jv-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:-16px 0 40px}
+.jv-two>div{background:var(--g100);border-radius:var(--r);padding:28px}
+.jv-two h3{font-size:19px;margin-bottom:8px}
+.jv-two h3::before{content:"";display:block;width:24px;height:4px;border-radius:2px;background:var(--mint);margin-bottom:16px}
+.jv-two p{font-size:16px;color:var(--g600);line-height:1.55}
+@media (max-width:640px){.jv-two{grid-template-columns:1fr;margin-top:-8px}.jv-two>div{padding:24px}}
+
+.hero::after{background:linear-gradient(180deg,rgba(22,27,33,.45) 0%,rgba(22,27,33,0) 26%,rgba(22,27,33,.15) 45%,rgba(22,27,33,.88) 100%),linear-gradient(90deg,rgba(22,27,33,.55) 0%,rgba(22,27,33,0) 60%)}
+.hero h1{font-size:clamp(40px,5.6vw,80px);line-height:1;max-width:15ch;margin-bottom:28px;text-wrap:balance}
+.hero h1 span{display:block;font-size:.5em;font-weight:600;color:var(--mint);letter-spacing:-.01em;margin-bottom:.15em}
+.hero-k{color:#fff;font-size:14px}
+@media (max-width:640px){.hero h1{font-size:clamp(36px,10.5vw,50px)}}
+.hero-in{padding-top:140px}
+@media (max-width:640px){.hero-in{padding-top:110px}}
+
+.eln{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);align-items:end;gap:48px;align-items:center;margin-top:72px;padding-top:64px;border-top:1px solid var(--line)}
+.eln-img{margin:0;border-bottom:1px solid var(--line)}
+.eln .eln-img img{width:100%;height:auto;display:block}
+.eln .lbl{margin-bottom:16px}
+.eln blockquote{margin:0 0 28px;font-size:clamp(20px,2vw,26px);line-height:1.4;font-weight:500;color:var(--ink);letter-spacing:-.01em;max-width:34ch}
+.eln-name{display:flex;flex-direction:column;gap:2px;padding-left:16px;border-left:4px solid var(--mint)}
+.eln-name b{font-size:18px;font-weight:600;color:var(--ink)}
+.eln-name span{font-size:15px;color:var(--g500)}
+@media (max-width:1000px){.eln{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px}}
+@media (max-width:640px){.eln{grid-template-columns:1fr;margin-top:48px;padding-top:48px;gap:24px}.eln-img{width:70%}}
+.eln-sig{display:block;width:220px;height:auto;margin:0 0 10px -6px}
+.eln .eln-txt{padding-bottom:8px}
+@media (max-width:640px){.eln-img{width:200px}.eln-sig{width:180px}}
+
+.eln{display:block;grid-template-columns:none;max-width:760px}
+.eln blockquote{max-width:none}
+.eln-by{display:flex;align-items:center;gap:16px}
+.eln-by img{width:72px;height:72px;border-radius:50%;background:var(--mint);object-fit:cover;flex:none}
+.eln-by p{display:flex;flex-direction:column;gap:2px;margin:0}
+.eln-by b{font-size:18px;font-weight:600;color:var(--ink)}
+.eln-by span{font-size:15px;color:var(--g500)}
+@media (max-width:640px){.eln{margin-top:48px;padding-top:40px}.eln blockquote{font-size:19px;margin-bottom:24px}.eln-by img{width:60px;height:60px}.eln-by b{font-size:17px}.eln-by span{font-size:14px}}
+
+/* ===== MOBIL OPTIMALIZÁLÁS ===== */
+.attb,.jv-btn{line-height:1.25;text-align:left}
+@media (max-width:640px){
+  .band{padding-block:56px}
+  .band h2{font-size:30px;margin-bottom:16px}
+  .lead{font-size:16px;margin-bottom:28px}
+  .floor{margin-bottom:16px}
+  nav .links{-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent);padding-right:24px}
+  nav .links a{padding:10px 8px;font-size:14px}
+  .hero-in{min-height:auto;padding-top:96px;padding-bottom:40px}
+  .hero-k{font-size:12px;margin-bottom:12px}
+  .hero-btns{gap:10px}
+  .hero-btns a{min-height:48px;display:flex;align-items:center;justify-content:center}
+  .attb{min-height:44px;padding:10px 16px;border-radius:22px;font-size:14px}
+  .jv-btn{min-height:52px;padding:12px 20px;border-radius:26px;justify-content:center;text-align:center}
+  .press li{padding:14px 18px}
+  .press a{display:block;padding:6px 0 4px;font-size:16px}
+  .pyr small{font-size:12px}
+  .pgrid figcaption span{font-size:12px}
+  .floor span,  .k span{font-size:14px}
+  .tl h3{font-size:17px}
+  .tl p{font-size:15px}
+  .impact-q h3,.tan-cards h3,.jv-two h3{font-size:18px}
+  .chain li{padding:22px}
+  .chain b{font-size:20px}
+  .tan-big strong{font-size:44px}
+  .fcard strong{font-size:21px}
+  .fc{padding:20px}
+  .gal3{grid-auto-rows:140px}
+  .dg figure{max-width:240px}
+  table{font-size:14px}
+  .bal b{font-size:18px}
+  .amts button{min-height:48px}
+  .don{padding:20px}
+  footer.band{padding-block:40px}
+  footer .wrap{gap:24px}
+  }
+@media (max-width:380px){
+  .band h2{font-size:27px}
+  .hero h1{font-size:34px}
+  .krow{grid-template-columns:1fr 1fr;gap:22px 14px}
+  .amts{grid-template-columns:1fr 1fr 1fr;gap:6px}
+  .amts button{font-size:14px}
+}
+.pyr small,.pgrid figcaption span,.press a{display:inline-block;padding:4px 0}
+.tl .t{display:flex;flex-wrap:wrap;column-gap:10px}.tl .t>h3,.tl .t>p{flex-basis:100%}
+.attb2{background:#fff;border:1.5px solid var(--ink)}.attb2:hover{background:var(--g100)}
+
+/* Bevezető: négy kattintható doboz */
+#ev .chips{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-self:end}
+#ev .chips a{display:flex;flex-direction:column;gap:4px;padding:20px 22px;border-radius:var(--r);background:var(--g100);text-decoration:none;color:var(--g600);font-size:15px;line-height:1.45;position:relative;transition:background .15s,color .15s,transform .15s}
+#ev .chips a b{font-size:17px;font-weight:600;color:var(--ink)}
+#ev .chips a::after{content:"→";position:absolute;right:18px;top:18px;font-weight:600;color:var(--g500);transition:color .15s,transform .15s}
+#ev .chips a:hover,#ev .chips a:focus-visible{background:var(--mint);color:var(--ink)}
+#ev .chips a:hover::after{color:var(--ink);transform:translateX(3px)}
+@media (max-width:1000px){#ev .chips{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){#ev .chips{grid-template-columns:1fr;gap:8px}#ev .chips a{padding:16px 44px 16px 18px}#ev .chips a:active{background:var(--mint)}}
+/* elnöki fej háttér nélkül, nagyobb */
+.eln-by img{width:104px;height:104px;border-radius:0;background:none;object-fit:contain;object-position:bottom}
+.eln-by{align-items:flex-end;gap:18px;border-bottom:1px solid var(--line)}
+.eln-by p{padding-bottom:16px}
+@media (max-width:640px){.eln-by img{width:92px;height:92px}}
+/* képek, videó, szöveg finomítás */
+img{height:auto}
+.pk-v video{background:var(--ink)}
+.lead,.tl p,.impact-q p,.tan-cards p,.jv-two p,.fsum,.pk-txt p{text-wrap:pretty}
+.band h2,.tl h3,.fcard strong{text-wrap:balance}
+@media (max-width:640px){.pk-v1{aspect-ratio:4/3}.gal3 figure img,.gal2 img,.pgrid img{content-visibility:auto}}
+
+#ev .wrap{display:block}
+#ev .lead{margin-bottom:40px}
+#ev .chips{grid-template-columns:repeat(4,minmax(0,1fr));margin:0}
+#ev .chips a span{display:block;background:none;padding:0;border:0;border-radius:0;font-size:15px;color:inherit}
+#ev .chips a b{padding-right:24px}
+@media (max-width:1000px){#ev .chips{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){#ev .chips{grid-template-columns:1fr}#ev .lead{margin-bottom:28px}}
+
+/* ===== KOMPAKT DOBOZOK ===== */
+.chain{gap:12px}
+.chain li{display:grid;grid-template-columns:32px 1fr;column-gap:12px;align-items:center;padding:16px 18px}
+.chain li::before{grid-row:1/span 2;width:32px;height:32px;margin:0;font-size:15px}
+.chain b{font-size:18px;margin:0}
+.chain span{font-size:14px;line-height:1.45;grid-column:2}
+.chain li+li::after{top:50%;margin-top:-7px}
+.chain-sum{margin-top:16px;font-size:clamp(18px,1.8vw,21px)}
+.tan{margin-top:64px;padding-top:56px}
+.tan-proof{margin-top:32px;padding:24px;gap:16px 40px}
+.tan-big strong{font-size:clamp(36px,4vw,48px);margin-bottom:8px}
+.tan-proof ul{gap:10px}
+.tan-proof li{font-size:15px}
+.tan-cards{gap:12px;margin-top:12px}
+.tan-cards>div,.impact-q>div,.jv-two>div,.root2,.pyr-wrap>div:last-child{padding:20px 22px}
+.tan-cards h3::before,.impact-q h3::before,.jv-two h3::before{margin-bottom:12px;height:3px;width:20px}
+.tan-cards h3,.impact-q h3,.jv-two h3{font-size:17px;margin-bottom:6px}
+.tan-cards p,.impact-q p,.jv-two p{font-size:15px;line-height:1.5}
+.impact-q{gap:12px}
+.jv-two{gap:12px}
+.root2 p{padding:10px 0}
+#ev .chips a{padding:14px 16px}
+.fcard{padding:22px;gap:8px}
+.fc{padding:28px;gap:32px}
+.dgp{padding:20px 24px}
+.pyr-wrap{margin-top:40px}
+@media (max-width:1000px){.chain li+li::after{left:32px;top:-13px;margin:0}}
+@media (max-width:640px){
+  .chain{gap:8px}
+  .chain li{padding:12px 14px;grid-template-columns:28px 1fr}
+  .chain li::before{width:28px;height:28px;font-size:13px}
+  .chain li+li::after{display:none}
+  .chain b{font-size:16px}
+  .tan{margin-top:48px;padding-top:40px}
+  .tan-proof{padding:18px}
+  .tan-big strong{font-size:36px}
+  .tan-cards>div,.impact-q>div,.jv-two>div,.root2,.pyr-wrap>div:last-child,.fcard{padding:16px 18px}
+  .tan-cards,.impact-q,.jv-two{gap:8px}
+  #ev .chips a{padding:12px 40px 12px 14px}
+  #ev .chips a b{font-size:16px}
+  #ev .chips a span{font-size:14px}
+  .fc{padding:18px;margin-top:40px}
+  .gal3{grid-auto-rows:120px}
+  .pgrid{gap:14px 10px}
+}
+@media (max-width:640px){.tan-proof li,.tan-big span,.tan-cards p,.impact-q p,.jv-two p,.chain span{font-size:14px;line-height:1.5}.tan-cards h3,.impact-q h3,.jv-two h3{font-size:16px}.tan-proof ul{gap:8px}}
+.pk-tl{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--p700);margin:0 0 10px!important}
+.pk{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px}
+.pk-v1{max-width:380px;justify-self:end;width:100%}
+.pk-txt>p.pk-tl{color:var(--p700)}
+@media (max-width:1000px){.pk{grid-template-columns:1fr}.pk-v1{justify-self:start;max-width:420px}}
+@media (max-width:640px){.pk-v1{max-width:300px}}
+.band h2:has(+ :not(.lead)){margin-bottom:32px}
+@media (max-width:640px){.band h2:has(+ :not(.lead)){margin-bottom:24px}}
+.floorsec>.wrap>h2:first-child,.floorsec>.wrap>.lbl:first-child{margin-top:0}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b><img src="grund-horizontal-dark.svg" alt="GRUND" width="96" height="30"></b>
+  <div class="links">
+    <a href="#ev">A 2026-os év</a><a href="#helyzet">Kiindulópont</a><a href="#idovonal">Idővonal</a><a href="#hatas">Eredmények</a><a href="#tanulsagok">Tanulságok</a><a href="#kepek">Képek</a><a href="#sajto">Sajtó</a><a href="#palyak">Pályák</a><a href="#digitalis">Digitális</a><a href="#javaslat">Javaslat</a><a href="#penzugy">Pénzügy</a><a href="#tamogass">Támogatás</a>
+  </div>
+  <a class="cta" href="#tamogass">Támogatom</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <img class="hero-img" src="hero2.webp" srcset="hero2-1100.webp 1100w, hero2.webp 2400w" sizes="100vw" fetchpriority="high" alt="Közösségi sportpálya légifotón egy miskolci parkban, háttérben a várossal" width="2400" height="1599">
+  <div class="wrap hero-in">
+    <img class="hero-logo" src="grund-vertical-white.svg" alt="GRUND" width="120" height="96">
+    <p class="hero-k">GRUND Mozgalom Egyesület · Miskolc</p>
+    <h1><span>2026</span>Összefoglaló és esettanulmány</h1>
+    <p class="hero-p">Hogyan kel újra életre egy pálya? Az év története: mit valósítottunk meg, kiknek szólt, mit tanultunk belőle, és mire fordítottuk a ránk bízott forrásokat. Nyíltan, forintra pontosan.</p>
+    <div class="hero-btns"><a class="b1" href="#ev">Az esettanulmány</a><a class="b2" href="#tamogass">Támogatom</a></div>
+  </div>
+</header>
+
+<section class="kpis" aria-label="A 2026-os év számokban"><div class="krow">
+  <div class="k"><strong>20+</strong><span>közösségi sportesemény</span></div>
+  <div class="k"><strong>Digitális rendszer</strong><span>városi pályák egy helyen, láthatóan és foglalhatóan</span></div>
+  <div class="k"><strong>Sportkataszter</strong><span>városi pályák feltérképezése, drónfotózás</span></div>
+  <div class="k"><strong>Koncepciótervek</strong><span>újragondolt városi létesítmények</span></div>
+</div></section>
+
+<section class="band floorsec" id="ev"><div class="wrap">
+  <h2>2026: a pilotprogram éve</h2>
+  <p class="lead">2026 a tanulás és a megértés éve volt. Lefektettük egy új városi sportrendszer alapjait, amely a mai kor kérdéseire ad választ: hogyan lehet újraértelmezni a közösségi, szabadidős sportot egy városban. Ezen az oldalon a programjaink mellett a teljes 2026-os pénzügyi elszámolásunkat is közzétesszük, hogy minden támogatónk és partnerünk lássa, mi történt a munkájával és a pénzével.</p>
+  <nav class="chips" aria-label="Az év fő területei">
+    <a href="#kepek"><b>Közösség</b><span>ingyenes események minden korosztálynak</span></a>
+    <a href="#palyak"><b>Sportkataszter</b><span>pályák feltérképezése, drónfotózás</span></a>
+    <a href="#javaslat"><b>Újragondolt terek</b><span>koncepciótervek a meglévő létesítményekre</span></a>
+    <a href="#digitalis"><b>Digitális támogatás</b><span>a városi pályák egy helyen, foglalhatóan</span></a>
+  </nav>
+
+  <div class="eln">
+    <p class="lbl">Az elnök szavai</p>
+    <blockquote>„Gyerekként a grundon tanultunk meg játszani, csapatot választani és egymásra figyelni. Ezeket a pályákat ma is ott találjuk a lakótelepek között, csak senki nem hívja oda az embereket. 2026-ban megmutattuk, hogy egy szervezővel, egy kis zenével és nyitott alkalmakkal újra megtelnek. Köszönjük mindenkinek, aki velünk tartott, támogatott vagy beállt egy meccsre.”</blockquote>
+    <div class="eln-by">
+      <img src="kepek/elnok-fej.png" alt="Terdik Gábor portréja" width="320" height="320">
+      <p><b>Terdik Gábor</b><span>elnök, GRUND Mozgalom Egyesület</span></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band floorsec" id="helyzet"><div class="wrap">
+  <h2>Honnan indulunk</h2>
+  <div class="hz">
+    <div>
+      <p class="lead">A közösségi sport nem a pályák hiánya miatt gyengül, hanem mert a szervezés túl nehéz.</p>
+      <ul class="hzl">
+        <li><b>Nehéz elkezdeni:</b> kevesen szerveznek amatőr sportot, a lehetőségek láthatatlanok.</li>
+        <li><b>Kihasználatlan pályák:</b> sok pálya rossz állapotú, nehezen elérhető vagy üres.</li>
+        <li><b>Elfogytak a szervezők:</b> a gyerekek már nem tanulják meg, hogyan hozzanak össze egy meccset.</li>
+        <li><b>Nincs adat:</b> nem mérhető a sportolás, nincs egységes pályaadatbázis.</li>
+      </ul>
+    </div>
+    <div class="root2">
+      <h3>A probléma gyökere</h3>
+      <p><b>Túl nagy a súrlódás:</b> harminc évvel ezelőtti üzemeltetés, a régi grundoknak nincs gazdájuk.</p>
+      <p><b>Digitális elszigetelődés:</b> a képernyő kiszorítja a személyes találkozást.</p>
+      <p><b>Követhetetlen források:</b> a sportra fordított pénz hatása nem mérhető.</p>
+    </div>
+  </div>
+<div class="pyr-wrap">
+    <div class="pyr" aria-label="Sportpiramis">
+      <div style="--w:36%">Profi sportszervezet</div>
+      <div style="--w:50%">Sportakadémia</div>
+      <div style="--w:64%">Kisebb sportklub</div>
+      <div style="--w:79%">Diákolimpia · diákbajnokság · amatőr csapatok</div>
+      <div class="base" style="--w:94%">Grund: közösségi, szabadidős sport, mindenkinek<small>itt dolgozik a GRUND</small></div>
+    </div>
+    <div><h3>Alulról építkező sportpiramis</h3><p>Eddig felülről próbálták építeni a sportot, nem alulról. A GRUND a piramis alapját erősíti: a szabad, közösségi sportot, ahol bárki elkezdheti. Erre épül a diáksport, az amatőr bajnokságok, a klubok és végül a profi sport is.</p></div>
+  </div>
+</div></section>
+
+<section class="band floorsec" id="idovonal"><div class="wrap">
+  <h2>Az év mérföldkövei</h2>
+  
+  <ol class="tl" id="tl"></ol>
+</div></section>
+
+<section class="band floorsec" id="hatas"><div class="wrap">
+  <h2>Amit 2026-ban elértünk</h2>
+  <p class="lead">A GRUND célja, hogy a városi sportpályák újra a közösségé legyenek. 2026-ban ezt négy irányban vittük előre.</p>
+  <div class="impact-q">
+    <div><h3>Mozgásban tartott közösség</h3><p>Több mint 20 ingyenes, mindenki számára nyitott sporteseményt szerveztünk Miskolcon; a legnépesebb alkalmon egyszerre több mint 200-an sportoltak. A nyári Grund Piknik hat szombatján a Népkert sportpályái családoknak, baráti társaságoknak, cégeknek és városrészi csapatoknak adtak helyet.</p></div>
+    <div><h3>Gyerekek a pályán</h3><p>Aho Nina és Kányási Veronika Flow Camp kosárlabdatáborában gyerekek egy hétig edzői felügyelet mellett sportoltak és éltek közösségben. A tábor szervezői hátterét a GRUND biztosította, a BioTechUSA és a Telekom partnerségével.</p></div>
+    <div><h3>Láthatóvá tett városi terek</h3><p>24 miskolci helyszínen mértük fel és fényképeztük le a sportpályákat, 17 helyszínt drónnal is, és koncepcióterveket készítettünk arra, hogyan válhatnak a meglévő létesítmények újra élő közösségi terekké. Ehhez az MKOSZ-szal is szakmai együttműködést kötöttünk.</p></div>
+    <div><h3>Digitalizált városi rendszer</h3><p>A Grund Sport Tech Kft. digitális rendszere a pilotprogram keretében díjmentesen tette láthatóvá és foglalhatóvá a Miskolci Egyetem, a Miskolci Sportcentrum Kft. és a Miskolci Szabadidőközpont pályáit. A városi sport így elérhetőbbé és átláthatóbbá vált: egy helyen látszik, hol, mikor és mennyiért lehet sportolni.</p></div>
+  </div>
+
+  <div class="tan" id="tanulsagok">
+    <p class="lbl">Tanulságok</p>
+    <h2 class="tan-h">Hogyan kel újra életre egy pálya?</h2>
+    <p class="lead">A 2026-os év legfontosabb tanulsága: a pálya önmagában nem elég. Egy sportpályára akkor kerül élet, ha van, aki megszervezi rajta a játékot.</p>
+    <ol class="chain">
+      <li><b>Szervező</b><span>Van, aki meghirdeti az alkalmat, fogadja az érkezőket, és elindítja az első meccset.</span></li>
+      <li><b>Közösség</b><span>A rendszeres alkalmakra visszajárnak az emberek, csapatok és ismeretségek alakulnak ki.</span></li>
+      <li><b>Pályahasználat</b><span>A közösség hétről hétre megtölti a pályát, akkor is, ha épp nincs nagy rendezvény.</span></li>
+    </ol>
+    <p class="chain-sum">Ha van szervező, van közösség. Ha van közösség, van pályahasználat.</p>
+
+    <div class="tan-proof">
+      <div class="tan-big"><strong>50–200 fő</strong><span>alkalmanként a népkerti Grund-napokon, egy korábban közösségi sportra alig használt pályán (a GRUND becslése)</span></div>
+      <ul>
+        <li><b>Egyedül is be lehetett állni.</b> Aki megérkezett, öt az öt ellen focizhatott, egy az egy vagy három a három ellen kosarazhatott, vagy csatlakozhatott a pilateshez.</li>
+        <li><b>A városrész adta a csapatot.</b> A focicsapatok Diósgyőr, az Avas és a Belváros köré szerveződtek, így egy új játékos a lakóhelye alapján is választhatott csapatot.</li>
+        <li><b>Az érkezés a fontos pillanat.</b> Tavasszal még az volt a kérdés, hogyan talál valaki szabad pályát. Nyárra kiderült: ugyanilyen fontos, hogy legyen, aki fogadja és beosztja az érkezőket.</li>
+      </ul>
+    </div>
+
+    <div class="tan-cards">
+      <div><h3>A szervezőkre kulcsszerep hárul</h3><p>Legyen szó baráti fociról, egy kupáról vagy egy városi bajnokságról, a játék mögött mindig ott áll valaki, aki összehívja a csapatokat, lefoglalja a pályát és levezeti az alkalmat. Az amatőr sport kulcsszereplői a szervezők: rajtuk múlik, hogy egy pálya üresen áll vagy megtelik élettel.</p></div>
+      <div><h3>A szervezés terheit mérsékelni, a szervezőket ösztönözni kell</h3><p>A pályakeresés, a foglalás és a meghirdetés digitális eszközökkel sokkal kevesebb munka. Ami marad, azt el kell ismerni és támogatni, hogy a szervezők hétről hétre vállalják.</p></div>
+      <div><h3>Új közösségekre van szükség az amatőr sportban</h3><p>A klubokon és az iskolai sporton kívül alig van olyan közösség, ahová egy felnőtt vagy egy kamasz egyedül is beállhat. A nyitott alkalmak és a városrészi csapatok ilyen belépési pontot adnak.</p></div>
+    </div>
+  </div>
+</div></section>
+<section class="band floorsec" id="kepek"><div class="wrap">
+  <h2>2026 képekben</h2>
+  
+  <div class="pk">
+    <div class="pk-txt">
+      <h3 class="gh">Grund Piknik a Népkertben</h3>
+      <p class="pk-lead">Egy nyitott sportpálya, egy szervező, zene, és a pálya életre kel.</p>
+      <p>Hat nyári szombaton, 16 és 20 óra között ingyenes sportprogram várt mindenkit a Népkertben, 3 évestől a nyugdíjasokig. Nem kellett hozzá csapat vagy bejelentkezés: aki megérkezett, beállhatott.</p>
+      <p class="pk-tl">Programok minden korosztálynak</p>
+      <ul class="pk-tags"><li>Foci</li><li>Kosárlabda</li><li>Ping-pong</li><li>Tollas</li><li>Pilates</li></ul>
+    </div>
+    <figure class="pk-v pk-v1"><video src="video/piknik-1.mp4" poster="video/piknik-1.jpg" controls muted loop playsinline preload="none"></video></figure>
+  </div>
+  <div class="gal3">
+    <figure class="big"><img decoding="async" width="1600" height="1068" loading="lazy" src="kepek/p-pilates-csoport.webp" srcset="kepek/p-pilates-csoport-800.webp 800w, kepek/p-pilates-csoport.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Szabadtéri pilates a Népkertben"><figcaption>Szabadtéri pilates a Népkertben</figcaption></figure>
+    <figure class="tall"><img decoding="async" width="1067" height="1600" loading="lazy" src="kepek/p-kosar-palya.webp" srcset="kepek/p-kosar-palya-800.webp 800w, kepek/p-kosar-palya.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Kosárlabda a szabadtéri pályán"><figcaption>Kosárlabda a szabadtéri pályán</figcaption></figure>
+    <figure class="tall"><img decoding="async" width="1067" height="1600" loading="lazy" src="kepek/p-pilates-park.webp" srcset="kepek/p-pilates-park-800.webp 800w, kepek/p-pilates-park.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Pilates a fák alatt"><figcaption>Pilates a fák alatt</figcaption></figure>
+    <figure class="wide"><img decoding="async" width="1600" height="1066" loading="lazy" src="kepek/p-foci-gyerekek.webp" srcset="kepek/p-foci-gyerekek-800.webp 800w, kepek/p-foci-gyerekek.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Gyerekfoci, a palánk mögött a szülők"><figcaption>Gyerekfoci, a palánk mögött a szülők</figcaption></figure>
+    <figure class="wide"><img decoding="async" width="1600" height="1066" loading="lazy" src="kepek/piknik-tizenegyes.webp" srcset="kepek/piknik-tizenegyes-800.webp 800w, kepek/piknik-tizenegyes.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Kicsik és nagyok ugyanazon a meccsen"><figcaption>Kicsik és nagyok ugyanazon a meccsen</figcaption></figure>
+  </div>
+  <p class="credit">Fotók: Kiss Viktor (augusztus 1.) és Horváth Csongor (július 25.)</p>
+
+  <div class="fc">
+    <div class="fc-txt">
+      <h3 class="gh" style="margin-top:0">Flow Camp, Tiszafüred</h3>
+      <p>Aho Nina és Kányási Veronika, a DVTK és a női válogatott kosárlabdázói második alkalommal rendezték meg nyári táborukat 13–16 éves lányoknak. A tábor szervezői hátterét a GRUND biztosította.</p>
+      <dl>
+        <div><dt>Időpont</dt><dd>2026. július 6–10.</dd></div>
+        <div><dt>Helyszín</dt><dd>Albatrosz Kemping, Tisza-tó</dd></div>
+        <div><dt>Korosztály</dt><dd>13–16 éves lányok</dd></div>
+        <div><dt>Partnerek</dt><dd>BioTechUSA, Telekom</dd></div>
+      </dl>
+      <p>Minden nap volt kosárlabdaedzés, mellette a mentális jóllétre épülő programok: relaxáció, hangtálterápia, közös alkotás és strandolás.</p>
+    </div>
+    <div class="gal2 fcg">
+      <figure class="w2"><img decoding="async" width="1400" height="934" loading="lazy" src="kepek/flow-csoport.webp" srcset="kepek/flow-csoport-800.webp 800w, kepek/flow-csoport.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="A 2026-os tábor csapata"><figcaption>A 2026-os tábor csapata</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+<section class="band floorsec" id="sajto"><div class="wrap">
+  <h2>Rólunk írták</h2>
+  <p class="lead">2026-ban megjelent cikkek a GRUND-ról, programjainkról és a Flow Campről.</p>
+  <div class="feat">
+    <a class="fcard" href="https://www.nemzetisport.hu/labdarugo-nb-i/2026/09/gera-daniel-uzeni-sracok-irany-a-grund" target="_blank" rel="noopener">
+      <img class="fimg" src="sajto/nemzetisport.jpg" alt="Gera Dániel, a cikk borítóképe" loading="lazy">
+      <span class="fmeta"><b>Nemzeti Sport</b><time>2026. szeptember 7.</time></span>
+      <strong>Gera Dániel üzeni: Srácok, irány a grund!</strong>
+      <span class="fsum">A volt DVTK-játékos három éve támogatja a mozgalmat. A cikkben Terdik Gábor a digitális platformról és az országos bővülés terveiről beszél.</span>
+      <span class="fgo">Cikk elolvasása</span>
+    </a>
+    <a class="fcard" href="https://mkosz.hu/hir/77336/az-amator-kozossegi-kosarlabdaert-partneri-egyuttmukodest-kotott-a-magyar-kosarlabdazok-orszagos-szovetsege-es-a-grund-sport-tech" target="_blank" rel="noopener">
+      <img class="fimg" src="sajto/mkosz.jpg" alt="MKOSZ és GRUND: A közösségi kosárlabdáért, a cikk borítóképe" loading="lazy">
+      <span class="fmeta"><b>MKOSZ</b><time>2026. augusztus 11.</time></span>
+      <strong>Az amatőr, közösségi kosárlabdáért: partneri együttműködést kötött a Magyar Kosárlabdázók Országos Szövetsége és a GRUND Sport Tech</strong>
+      <span class="fsum">A szövetség és a GRUND közösen dolgozik azon, hogy a szabadtéri kosárpályák megteljenek játékosokkal, igazolt és amatőr sportolókkal egyaránt.</span>
+      <span class="fgo">Cikk elolvasása</span>
+    </a>
+  </div>
+  <ol class="press"><li><time>2026. január 27.</time><span class="src2">minap.hu</span><a href="https://minap.hu/miskolc/2026/01/27/egyuttgondolkodasra-hivta-tagjait-es-partnereit-miskolci-belvarosi-kor" target="_blank" rel="noopener">Együttgondolkodásra hívta tagjait és partnereit a Miskolci Belvárosi Kör</a></li><li><time>2026. május</time><span class="src2">wbasket.hu</span><a href="https://wbasket.hu/a-sport-nem-csak-fizikai-kerdes-a-hosszu-tavu-fejlodes-kulcsa-a-mentalis-jollet-aho-ninaval-es-kanyasi-veraval-beszelgettunk/" target="_blank" rel="noopener">„A sport nem csak fizikai kérdés, a hosszú távú fejlődés kulcsa a mentális jóllét” – Aho Ninával és Kányási Verával beszélgettünk</a></li><li><time>2026. május 22.</time><span class="src2">MKOSZ</span><a href="https://mkosz.hu/hir/77058/a-hosszu-tavu-fejlodes-kulcsa-a-mentalis-jollet-masodik-alkalommal-rendezik-meg-a-flow-camp-et" target="_blank" rel="noopener">A hosszú távú fejlődés kulcsa a mentális jóllét – második alkalommal rendezik meg a Flow Camp-et</a></li><li><time>2026. június</time><span class="src2">DVTK hírek</span><a href="http://blog.dvtk.hu/36775-Meg_lehet_jelentkezni_Aho_Nina_es_Kanyasi_Veronika_taboraba-cikk-kosarlabda" target="_blank" rel="noopener">Még lehet jelentkezni Aho Nina és Kányási Veronika táborába</a></li><li><time>2026. július 22.</time><span class="src2">minap.hu</span><a href="https://minap.hu/miskolc/2026/07/22/barathegyi-focikupa-baratsagossag-jegyeben" target="_blank" rel="noopener">Baráthegyi Focikupa a barátságosság jegyében</a></li><li><time>2026. július 23.</time><span class="src2">minap.hu</span><a href="https://minap.hu/miskolc/2026/07/23/grund-piknik-ujra-megtelik-elettel-nepkert" target="_blank" rel="noopener">Újra megtelik élettel a Népkert: jön a Grund Piknik</a></li><li><time>2026. július 26.</time><span class="src2">minap.hu</span><a href="https://minap.hu/miskolc/2026/07/26/sporttal-es-piknikhangulattal-telt-meg-nepkert" target="_blank" rel="noopener">Sporttal és piknikhangulattal telt meg a Népkert</a></li><li><time>2026. augusztus 16.</time><span class="src2">minap.hu</span><a href="https://minap.hu/miskolc/2026/08/16/ti-vagytok-grund-nem-akarhol-hanem-nepkertben" target="_blank" rel="noopener">Ti vagytok a Grund, nem is akárhol, hanem a Népkertben</a></li><li><time>2026. szeptember 8.</time><span class="src2">minap.hu</span><a href="https://minap.hu/miskolc/2026/09/08/avasi-lepcso-futoverseny-avas-kilato-aktiv-programok" target="_blank" rel="noopener">375 lépcső neked hány perc?</a></li><li><time>2026. szeptember 25.</time><span class="src2">minap.hu</span><a href="https://minap.hu/miskolc/2026/09/25/folytatodik-sikerprojekt-ujra-kozossegi-munka-koltozik-miskolci-belvarosba" target="_blank" rel="noopener">Folytatódik a sikerprojekt, újra közösségi munka költözik a miskolci belvárosba</a></li><li><time>2026. szeptember 25.</time><span class="src2">minap.hu</span><a href="https://minap.hu/miskolc/2026/09/25/tizezer-es-egy-nagy-lepes-az-egeszsegert-ujra-egeszsegnap-volt-miskolcon" target="_blank" rel="noopener">Tízezer és egy nagy lépés az egészségért – újra Egészségnap volt Miskolcon</a></li></ol>
+</div></section>
+<section class="band floorsec" id="palyak"><div class="wrap">
+  <h2>Miskolc pályái, ahogy most kinéznek</h2>
+  <p class="lead">A sportkataszter első lépéseként 24 miskolci helyszínt jártunk be és fényképeztünk le; közülük 17 helyszínről drónnal, felülnézetből is készült felvétel. A képek a pályák valós állapotát mutatják, ez a kiindulópont a felújítási javaslatainkhoz.</p>
+  <div class="pgrid"><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/ifi.webp" srcset="palya/ifi-800.webp 800w, palya/ifi.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Ifi pálya és kondipark sportpálya légifotón"><figcaption>Ifi pálya és kondipark<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/avasteto.webp" srcset="palya/avasteto-800.webp 800w, palya/avasteto.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Avastető sportpálya légifotón"><figcaption>Avastető<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/udsc.webp" srcset="palya/udsc-800.webp 800w, palya/udsc.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="UDSC pályák sportpálya légifotón"><figcaption>UDSC pályák<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/nepkert-szabadido.webp" srcset="palya/nepkert-szabadido-800.webp 800w, palya/nepkert-szabadido.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Népkert – Szabadidőközpont sportpálya légifotón"><figcaption>Népkert – Szabadidőközpont<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/honved.webp" srcset="palya/honved-800.webp 800w, palya/honved.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Honvéd – Szentpéteri kapu sportpálya légifotón"><figcaption>Honvéd – Szentpéteri kapu<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/volan.webp" srcset="palya/volan-800.webp 800w, palya/volan.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Volán pálya sportpálya légifotón"><figcaption>Volán pálya<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/mvsc.webp" srcset="palya/mvsc-800.webp 800w, palya/mvsc.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="MVSC stadion sportpálya légifotón"><figcaption>MVSC stadion<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/vologda-dron.webp" srcset="palya/vologda-dron-800.webp 800w, palya/vologda-dron.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Vologda lakótelep sportpálya légifotón"><figcaption>Vologda lakótelep<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/hejocsaba-angyalpark-dron.webp" srcset="palya/hejocsaba-angyalpark-dron-800.webp 800w, palya/hejocsaba-angyalpark-dron.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Hejőcsaba – Angyalpark sportpálya légifotón"><figcaption>Hejőcsaba – Angyalpark<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/komlosteto-dron.webp" srcset="palya/komlosteto-dron-800.webp 800w, palya/komlosteto-dron.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Komlóstető sportpálya légifotón"><figcaption>Komlóstető<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/majlath-dron.webp" srcset="palya/majlath-dron-800.webp 800w, palya/majlath-dron.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Felső-Majláth sportpálya légifotón"><figcaption>Felső-Majláth<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/csanyik-kosar-dron.webp" srcset="palya/csanyik-kosar-dron-800.webp 800w, palya/csanyik-kosar-dron.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Csanyik – kosárlabdapálya sportpálya légifotón"><figcaption>Csanyik – kosárlabdapálya<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/csanyik-foci-dron.webp" srcset="palya/csanyik-foci-dron-800.webp 800w, palya/csanyik-foci-dron.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Csanyik – focipálya sportpálya légifotón"><figcaption>Csanyik – focipálya<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/szirma.webp" srcset="palya/szirma-800.webp 800w, palya/szirma.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Szirma sportpálya légifotón"><figcaption>Szirma<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/barathegyalja-dron.webp" srcset="palya/barathegyalja-dron-800.webp 800w, palya/barathegyalja-dron.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Baráthegyalja park sportpálya légifotón"><figcaption>Baráthegyalja park<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/egyetem-dron.webp" srcset="palya/egyetem-dron-800.webp 800w, palya/egyetem-dron.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Miskolci Egyetem sportpálya légifotón"><figcaption>Miskolci Egyetem<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/lillafured-dron.webp" srcset="palya/lillafured-dron-800.webp 800w, palya/lillafured-dron.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Lillafüred sportpálya légifotón"><figcaption>Lillafüred<span>légifotó</span></figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/nepkert.webp" srcset="palya/nepkert-800.webp 800w, palya/nepkert.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Népkert – kosárlabdapálya sportpálya"><figcaption>Népkert – kosárlabdapálya</figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/hejocsaba-holcim.webp" srcset="palya/hejocsaba-holcim-800.webp 800w, palya/hejocsaba-holcim.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Hejőcsaba – Holcim sportpálya"><figcaption>Hejőcsaba – Holcim</figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/martin-kertvaros.webp" srcset="palya/martin-kertvaros-800.webp 800w, palya/martin-kertvaros.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Martin-kertváros sportpálya"><figcaption>Martin-kertváros</figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/avas-lakotelep.webp" srcset="palya/avas-lakotelep-800.webp 800w, palya/avas-lakotelep.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Avas lakótelep sportpálya"><figcaption>Avas lakótelep</figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/diosgyor-kuruc.webp" srcset="palya/diosgyor-kuruc-800.webp 800w, palya/diosgyor-kuruc.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Diósgyőr – Kuruc sportpálya"><figcaption>Diósgyőr – Kuruc</figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/belvaros.webp" srcset="palya/belvaros-800.webp 800w, palya/belvaros.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Belváros sportpálya"><figcaption>Belváros</figcaption></figure><figure><img decoding="async" width="900" height="600" loading="lazy" src="palya/berekalja.webp" srcset="palya/berekalja-800.webp 800w, palya/berekalja.webp 1600w" sizes="(max-width:640px) 50vw, 33vw" alt="Berekalja – Honfoglalás park sportpálya"><figcaption>Berekalja – Honfoglalás park</figcaption></figure></div>
+</div></section>
+
+
+<section class="band floorsec" id="digitalis"><div class="wrap">
+  <h2>Digitális rendszer a városi sportért</h2>
+  <div class="dg">
+    <div>
+      <p class="lead">A Grund Sport Tech Kft. digitális rendszert hozott létre, hogy a városi sport elérhetőbb és átláthatóbb legyen.</p>
+      <ul class="dgl">
+        <li><b>Egy helyen kereshető:</b> a miskolci pályák helyszín, sportág és időpont szerint.</li>
+        <li><b>Átlátható:</b> minden pályánál látszik az ár, vagy az, hogy ingyenesen használható.</li>
+        <li><b>Közvetlenül foglalható:</b> telefonálás és papírnaptár helyett néhány kattintással.</li>
+        <li><b>Egymás mellett:</b> az ingyenes közösségi grundok és a bérelhető pályák.</li>
+      </ul>
+      <div class="dgp">
+        <h3>Üzemeltetési partnerség</h3>
+        <p>A Kft. a rendszert 2026-ban díjmentesen biztosította a város legnagyobb pályaüzemeltetőinek:</p>
+        <div class="dgo"><span>Miskolci Egyetem</span><span>Miskolci Sportcentrum Kft.</span><span>Miskolci Szabadidőközpont</span></div>
+        <p>Pályáik így láthatóvá és foglalhatóvá váltak, az üzemeltetők pedig jobban ki tudják használni a szabad idősávokat. A rendszerben megtalálható például a Miskolci Egyetem két műfüves pályája, az Ifjúsági műfüves sportpálya és az ingyenesen használható Honvéd Papp József sporttelep.</p>
+      </div>
+    </div>
+    <figure><img decoding="async" width="520" height="950" loading="lazy" src="digitalis/app-palyak.webp" srcset="digitalis/app-palyak-800.webp 800w, digitalis/app-palyak.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="A GRUND rendszer pályakereső nézete miskolci pályákkal és árakkal"><figcaption>A pályakereső nézet a rendszerben</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band floorsec" id="javaslat"><div class="wrap">
+  <h2>Koncepciós javaslat: újragondolt városi sportterek</h2>
+  <p class="lead">A sportkataszterre építve javaslatot készítettünk arra, hogyan válhatnak Miskolc meglévő, de alulhasznált pályái újra élő közösségi terekké. A probléma nem a pályák hiánya, hanem a rendszer hiánya: a javaslat a fizikai teret, a szervezést és a közösségi működést kapcsolja össze.</p>
+  <div class="jv-two">
+    <div><h3>Köztéri pályák</h3><p>A lakótelepi és parki pályák nagy része egy korábbi rendszerből maradt ránk, gazda nélkül. Pályaörökbefogadással és közösségi akciókkal ezek újra a környéken élők közös tereivé válhatnak.</p></div>
+    <div><h3>Bérelhető létesítmények</h3><p>A jobban felszerelt sportlétesítmények nehezen elérhetők és költségesek egy amatőr csapatnak. Szervezők segítségével, közös alkalmakkal tölthetők meg, és ehhez átlátható, foglalható rendszerre van szükség.</p></div>
+  </div>
+  <div class="jv-hero"><img decoding="async" width="1536" height="1024" loading="lazy" src="javaslat/koncepcio-borito.webp" srcset="javaslat/koncepcio-borito-800.webp 800w, javaslat/koncepcio-borito.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Látványterv: megújult közösségi sportpálya a város fölött, légifotó-szerű nézetben"><span>Látványterv, illusztráció</span></div>
+  <h3 class="jv-sub">Öt javasolt helyszín, öt különböző városi környezet</h3>
+  <div class="jv">
+    <figure><img decoding="async" width="900" height="600" loading="lazy" src="javaslat/avas.webp" srcset="javaslat/avas-800.webp 800w, javaslat/avas.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Avasi Sport és Szabadidő Park légifotón"><figcaption><b>Avasi Sport és Szabadidő Park</b><span>Társadalmi fókuszpont: rendszeres ifjúsági programok a legnagyobb lakótelepen.</span></figcaption></figure>
+    <figure><img decoding="async" width="900" height="600" loading="lazy" src="javaslat/ifi.webp" srcset="javaslat/ifi-800.webp 800w, javaslat/ifi.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Miskolc Ifjúsági Sportpálya légifotón"><figcaption><b>Ifjúsági Sportpálya</b><span>Mintaterület: a közösségi sport beillesztése egy meglévő sportkomplexumba.</span></figcaption></figure>
+    <figure><img decoding="async" width="900" height="600" loading="lazy" src="javaslat/honved.webp" srcset="javaslat/honved-800.webp 800w, javaslat/honved.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Honvéd Papp József SE pálya légifotón"><figcaption><b>Honvéd Papp József SE pálya</b><span>Újraaktiválás: jó állapotú, de kihasználatlan pálya bekapcsolása.</span></figcaption></figure>
+    <figure><img decoding="async" width="900" height="600" loading="lazy" src="javaslat/belvaros.webp" srcset="javaslat/belvaros-800.webp 800w, javaslat/belvaros.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Belvárosi grund a Corvin utcában"><figcaption><b>Belvárosi Grund</b><span>A városi sport kirakata: alacsony küszöbű mozgás a város szívében.</span></figcaption></figure>
+    <figure><img decoding="async" width="900" height="600" loading="lazy" src="javaslat/barathegy.webp" srcset="javaslat/barathegy-800.webp 800w, javaslat/barathegy.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="Diósgyőr, Baráthegyaljai park légifotón"><figcaption><b>Diósgyőr – Baráthegyaljai park</b><span>Családi és rekreációs modell, generációkon átívelő használattal.</span></figcaption></figure>
+  </div>
+  <div class="jv-btns">
+    <button type="button" class="jv-btn" data-doc="koncepcio">A teljes koncepciós javaslat megtekintése (8 oldal)</button>
+    <button type="button" class="jv-btn jv-btn2" data-doc="uzemeltetes">Üzemeltetői koncepciós javaslat (8 oldal)</button>
+  </div>
+  <p class="jv-note">Az üzemeltetői javaslat azt mutatja be, hogyan lehetne működtetni az Avas-tetői Sportparkot és a Miskolc Ifjúsági Sportpályát a GRUND által összeállított koncepció szerint: programritmus, partneri szerepek, fenntartható működés és 12 hónapos bevezetés.</p>
+</div></section>
+
+<section class="band floorsec" id="penzugy"><div class="wrap">
+  <h2>Pénzügyi elszámolás 2026</h2>
+  <p class="lead">Az egyesület pénzügyeit az OTP Banknál vezetett bankszámláján bonyolítja. Az alábbi elszámolás ennek a számlának a teljes 2026-os forgalmán és a beérkezett számlákon alapul. 2026-ban 6,37 millió forint bevételből valósítottuk meg az év programjait, és az évet pozitív egyenleggel zárjuk.</p>
+  <div class="fin">
+    <div>
+      <h3>Bevételek <span id="inTot">6 371 486 Ft</span></h3>
+      <div class="scroll"><table><thead><tr><th>Forrás</th><th class="n">Összeg (Ft)</th></tr></thead><tbody id="inc"></tbody></table></div>
+    </div>
+    <div>
+      <h3>Költségek <span id="exTot">6 401 526 Ft</span></h3>
+      <div class="scroll"><table><thead><tr><th>Költségcsoport</th><th class="n">Összeg (Ft)</th></tr></thead><tbody id="exp"></tbody></table></div>
+    </div>
+  </div>
+  <div class="bal">
+    <div><span>Nyitó egyenleg, jan. 1.</span><b>41 808 Ft</b></div>
+    <div><span>Bevételek</span><b>+6 371 486 Ft</b></div>
+    <div><span>Költségek</span><b>−6 401 526 Ft</b></div>
+    <div class="acc"><span>Záró egyenleg</span><b>11 768 Ft</b></div>
+  </div>
+  <p class="src">Az adatok forrása az egyesület OTP Bank-számlájának forgalma (2026. január 1. – december 19.) és a beérkezett számlák. A nyitó egyenleg a forgalomból számított érték. A könyvelés által lezárt hivatalos beszámolót a jogszabályi határidőig letétbe helyezzük.</p>
+</div></section>
+
+<section class="band" id="galeria" hidden><div class="wrap">
+  <div class="galbar">
+    <h2 style="margin:0">Képekben az év</h2>
+    <div class="arrows"><button class="btn" id="prev" aria-label="Előző kép">←</button><button class="btn" id="next" aria-label="Következő kép">→</button></div>
+  </div>
+  <p class="lead" style="margin-top:12px">Pillanatok a 2026-os év eseményeiről.</p>
+  <input type="file" id="addPh" accept="image/*" multiple hidden>
+  <div class="gal" id="gal" tabindex="0" aria-label="Eseményfotók"></div>
+</div></section>
+
+<section class="band floorsec" id="tamogass"><div class="wrap">
+  <div>
+    <h2>Legyen 2027&#8209;ben is grund</h2>
+    <p class="lead">2027-ben az 50. DG Kupán digitális partnerként veszünk részt, új szemlélettel indítunk városi amatőr bajnokságokat, és elindítjuk a közösségi pályák örökbefogadását és felújítását. Ehhez a közösség támogatására is számítunk.</p>
+    <p>Az adományokat a Donately biztonságos fizetési oldalán fogadjuk, közvetlenül a GRUND Mozgalom Egyesület javára. Az adományokat a közösségi események, a táborok, valamint a közösségi pályák felmérésének és felújításának költségeire fordítjuk, és a következő beszámolóban ugyanilyen nyíltan elszámolunk velük.</p>
+  </div>
+  <div class="don">
+    <h3 style="margin:0">Választható összeg</h3>
+    <div class="amts" id="amts"></div>
+    <label for="own">Egyedi összeg (Ft)</label>
+    <input type="number" id="own" min="500" step="500" inputmode="numeric" placeholder="pl. 15000">
+    <p class="what" id="what"></p>
+    <a class="go" id="go" href="#tamogass" aria-disabled="true">Adományozás</a>
+    <small>A gomb a Donately kampányoldalát nyitja meg új lapon.</small>
+  </div>
+</div></section>
+
+<div id="att" role="dialog" aria-modal="true" aria-label="Melléklet">
+  <div class="bar2"><b id="aTitle"></b>
+    <div class="ctl"><button type="button" id="aPrev" aria-label="Előző oldal">←</button><button type="button" id="aNext" aria-label="Következő oldal">→</button><a id="aPdf" href="mkosz-kiajanlo.pdf" target="_blank" rel="noopener">PDF megnyitása</a><button type="button" id="aClose">Bezárás</button></div>
+  </div>
+  <div id="slides" tabindex="0"></div>
+  <div class="cnt" id="aCnt"></div>
+</div>
+
+<footer class="band"><div class="wrap">
+  <div><b>GRUND Mozgalom Egyesület</b><p>3501 Miskolc, Széchenyi István utca 51–53.<br>Adószám: 19405269-1-05</p></div>
+  <div><b>Kapcsolat</b><p>Terdik Gábor, elnök<br>gabor.terdik@grund.gg</p></div>
+  <div><b>Partnereink 2026-ban</b><p>Miskolc MJV Önkormányzata · MKOSZ · Decathlon · BioTechUSA · Telekom</p><p style="margin-top:10px;font-size:13px">Az oldal adatai 2026. december 19-i állapotot tükröznek.</p></div>
+</div></footer>
+
+
+
+<script>
+{
+/* === SZERKESZTHETŐ ADATOK ===
+   null = "adat feltöltés alatt". Számokat forintban / darabban írj be. */
+const DONATELY_URL = ""; // pl. "https://www.donately.com/grund/..." – a kampányoldal linkje
+
+const timeline = [
+  {d:"2026", t:"Városi sportkataszter digitalizálása", p:"A miskolci sportpályák feltérképezése, adatlapjainak elkészítése és drónfotózása.", pics:1},
+  {d:"2026", t:"Koncepciótervek", p:"Tervek az újragondolt városi sportlétesítményekre: hogyan lehet a meglévő pályákból közösségi tereket építeni. Koncepciós javaslatunk öt helyszínre készült: Avas, Ifjúsági Sportpálya, Honvéd, Belváros és Diósgyőr–Baráthegyalja.", doc:"koncepcio"},
+  {d:"2026", t:"Digitális rendszer és üzemeltetési partnerség", p:"A Grund Sport Tech Kft. digitális rendszert hozott létre a városi pályák kereséséhez és foglalásához, és díjmentesen biztosította a Miskolci Egyetemnek, a Miskolci Sportcentrum Kft.-nek és a Miskolci Szabadidőközpontnak.", link:["#digitalis","Bővebben a digitális rendszerről"]},
+  {d:"júl. 6–10.", t:"Flow Camp kosárlabdatábor, Tiszafüred", press:["https://mkosz.hu/hir/77058/a-hosszu-tavu-fejlodes-kulcsa-a-mentalis-jollet-masodik-alkalommal-rendezik-meg-a-flow-camp-et","Cikk: MKOSZ"], p:"Aho Nina és Kányási Veronika nyári kosárlabdatáborának szervezői hátterét a GRUND biztosította, a 2025-ös tábor után ismét: 13–16 éves lányok táboroztak a Tisza-tó partján, az Albatrosz Kempingben. Partnereink: BioTechUSA és Telekom."},
+  {d:"júl. 25 – aug. 29.", t:"Grund Piknik a Népkertben", press:["https://minap.hu/miskolc/2026/07/26/sporttal-es-piknikhangulattal-telt-meg-nepkert","Cikk: minap.hu"], p:"Hat szombat, 16 és 20 óra között: nyitóhétvége, kosárlabdahét, Céges Kupa, Városrészek Kupája, családi hét, szezonzáró. Az első alkalomra több mint 40 gyerek jött el, a szülők közül is sokan beálltak játszani. A szabadtéri pilatesen a New Pilates by AD instruktoraival egy-egy alkalommal 20-an mozogtak."},
+  {d:"2026 augusztus", t:"MKOSZ együttműködés", p:"Szakmai megállapodás a Magyar Kosárlabdázók Országos Szövetségével. A közös együttműködési ajánlat a szövetség tagklubjaihoz jutott el.", doc:"mkosz"},
+  {d:"szept. 25–26.", t:"Városi Egészségnap és MBEK Streetball Kupa", press:["https://minap.hu/miskolc/2026/09/25/folytatodik-sikerprojekt-ujra-kozossegi-munka-koltozik-miskolci-belvarosba","Cikk: minap.hu"], p:"Pénteken az Egészségnapon a fiatalok kosárlabdáztak a belvárosban, szombaton 3×3-as streetball tornát rendeztünk a Szent István téren az MBEK, a MEAFC és Miskolc Megyei Jogú Város Önkormányzata közreműködésével."},
+  {d:"okt. 23.", t:"Régi idők focija: zárult a miskolci pilot", p:"Nosztalgia sportnap az Újdiósgyőri Sport Clubbal a Torontáli utcában. Ezzel a nappal zárult a GRUND 532 napos miskolci pilotprogramja."},
+  {d:"2026", t:"Partnerrendezvények", p:"Partnerként vettünk részt a Parkban Tali, az Aktív+ és a Népkerti Sport Party programjain."},
+  {d:"2026 egész év", t:"20+ közösségi sportesemény", p:"Saját és partnerrendezvények Miskolcon: foci, kosárlabda, pingpong, tollas és pilates. A legnépesebb alkalmon egyszerre több mint 200-an sportoltak."},
+  {d:"2027", t:"Következik: 50. DG Kupa és új városi bajnokságok", p:"A jubileumi 50. DG Kupán a GRUND digitális partnerként vesz részt. Emellett új szemlélettel indítunk városi amatőr bajnokságokat.", next:1}
+];
+
+
+
+const income = [["Miskolc MJV Önkormányzata – működési támogatás",2000000],["Flow Camp részvételi díjak",2780000],["Tagi finanszírozás (a tagok saját hozzájárulása)",1564040],["Egyéb (biztosítási visszatérítés, banki jóváírás)",27446]];
+const expense = [["Flow Camp: szállás, ellátás, edzői díj, biztosítás",1950560],["Sporteszközök, merch, rendezvényelemek, utazás és szervezési költségek",1691000],["Pálya- és helyszínbérlet, eszközbérlet",1585025],["Kommunikáció és média",925098],["Sportkataszter: pályafotózás",70000],["Könyvelés, bankköltség és egyéb díjak",179843]];
+
+const photos = [
+  {t:"Grund Piknik – nyitóhétvége", s:"Népkert, július 25."},
+  {t:"Kosárlabdahét, 3v3", s:"Népkert, augusztus 1."},
+  {t:"Céges Kupa", s:"Népkert, augusztus 8."},
+  {t:"Városrészek Kupája", s:"Népkert, augusztus 15."},
+  {t:"Családi hét", s:"Népkert, augusztus 22."},
+  {t:"Flow Camp", s:"nyári kosárlabdatábor"},
+  {t:"Szezonzáró és díjátadó", s:"Népkert, augusztus 29."}
+];
+
+const amounts = [2000, 5000, 10000];
+const impactOf = a => "Köszönjük, hogy hozzájárulsz a 2027-es ingyenes közösségi programokhoz.";
+
+/* === MEGJELENÍTÉS === */
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ft = n => n.toLocaleString("hu-HU").replace(/\u00a0/g," ");
+const PEND = '<span class="pend">adat feltöltés alatt</span>';
+
+const DOCS={
+  mkosz:{btn:"MKOSZ együttműködési ajánlat",title:"MKOSZ × GRUND – együttműködési ajánlat kosárlabdaklubok részére",pdf:"mkosz-kiajanlo.pdf",n:15,src:i=>`mkosz/p-${String(i).padStart(2,"0")}.jpg`},
+  uzemeltetes:{btn:"üzemeltetői koncepciós javaslat (Avas-tető, Ifjúsági pálya)",title:"A jövő sportpályái Miskolcon – GRUND üzemeltetői koncepciós javaslat",pdf:"uzemeltetoi-koncepcio.pdf",n:8,src:i=>`uzemeltetes/p-${i}.jpg`},
+  koncepcio:{btn:"koncepciós javaslat (5 helyszín)",title:"Újragondolt városi sportterek – GRUND koncepciós javaslat, Miskolc",pdf:"koncepcioterv.pdf",n:8,src:i=>`koncepcio/p-${i}.jpg`}
+};
+$("tl").innerHTML = timeline.map(x => `<li class="${x.next?'next':''}"><time>${esc(x.d)}</time><span class="dot"></span><div class="t"><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p>${x.link?`<a class="attb" href="${x.link[0]}">${esc(x.link[1])}</a>`:''}${x.doc?`<button type="button" class="attb" data-doc="${x.doc}">Melléklet: ${esc(DOCS[x.doc].btn)}</button>`:''}${x.pics?'<a class="attb" href="#palyak">Képek a pályákról (24 helyszín)</a>':''}${x.press?`<a class="attb attb2" href="${x.press[0]}" target="_blank" rel="noopener">${esc(x.press[1])} ↗</a>`:''}</div></li>`).join("");
+
+
+
+const finRows = (rows, tb, totId) => {
+  $(tb).innerHTML = rows.map(([n,v]) => `<tr><td>${esc(n)}</td><td class="n">${v===null?PEND:ft(v)}</td></tr>`).join("");
+  if (rows.every(r => r[1] !== null)) { const t = rows.reduce((a,r)=>a+r[1],0); const el=$(totId); el.className=""; el.textContent = ft(t)+" Ft"; }
+};
+finRows(income,"inc","inTot"); finRows(expense,"exp","exTot");
+
+const icon = `<svg viewBox="0 0 120 90" aria-hidden="true"><rect x="6" y="10" width="108" height="72" rx="8" fill="none" stroke="#5c626d" stroke-width="3"/><circle cx="42" cy="36" r="9" fill="#c8452f"/><path d="M14 74 L46 48 L64 62 L82 44 L108 74Z" fill="#187C40"/></svg>`;
+const drawGal = (imgs=[]) => {
+  $("gal").innerHTML = photos.map((p,i) => `<figure><div class="ph">${imgs[i] ? `<img alt="${esc(p.t)}" src="${imgs[i]}">` : icon}</div><figcaption>${esc(p.t)}<small>${imgs[i]?'saját kép, csak előnézet':esc(p.s)+' · fotó feltöltés alatt'}</small></figcaption></figure>`).join("");
+};
+drawGal();
+$("addPh").addEventListener("change", e => {
+  const urls = [...e.target.files].slice(0, photos.length).map(f => URL.createObjectURL(f));
+  drawGal(urls);
+});
+const step = d => { const g=$("gal"); const w=g.querySelector("figure")?.offsetWidth||300; g.scrollBy({left:d*(w+16),behavior:"smooth"}); };
+$("prev").addEventListener("click", () => step(-1));
+$("next").addEventListener("click", () => step(1));
+$("gal").addEventListener("keydown", e => { if(e.key==="ArrowRight")step(1); if(e.key==="ArrowLeft")step(-1); });
+
+let pages=[];
+const att=$("att"), sl=$("slides");
+const cur=()=>Math.round(sl.scrollLeft/(sl.clientWidth+16));
+const go2=d=>{const n=Math.max(0,Math.min(pages.length-1,cur()+d));sl.children[n].scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"});};
+const cnt=()=>{$("aCnt").textContent=`${cur()+1} / ${pages.length}`;};
+sl.addEventListener("scroll",cnt);
+document.addEventListener("click",e=>{const b=e.target.closest("[data-doc]");if(!b)return;const d=DOCS[b.dataset.doc];
+  pages=Array.from({length:d.n},(_,i)=>d.src(i+1));
+  sl.innerHTML=pages.map((p,i)=>`<img loading="lazy" src="${p}" alt="${esc(d.btn)}, ${i+1}. oldal">`).join("");
+  $("aTitle").textContent=d.title; $("aPdf").href=d.pdf; att.setAttribute("aria-label",d.title);
+  att.classList.add("on");sl.scrollLeft=0;cnt();sl.focus();});
+$("aClose").addEventListener("click",()=>att.classList.remove("on"));
+$("aPrev").addEventListener("click",()=>go2(-1));
+$("aNext").addEventListener("click",()=>go2(1));
+document.addEventListener("keydown",e=>{if(!att.classList.contains("on"))return;if(e.key==="Escape")att.classList.remove("on");if(e.key==="ArrowRight")go2(1);if(e.key==="ArrowLeft")go2(-1);});
+
+let amt = 5000;
+const setAmt = a => {
+  amt = a;
+  document.querySelectorAll("#amts button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.a===a)));
+  $("what").textContent = a>0 ? ft(a)+" Ft: "+impactOf(a) : "";
+  const go = $("go");
+  if (DONATELY_URL) { go.href = DONATELY_URL; go.target = "_blank"; go.rel = "noopener"; go.removeAttribute("aria-disabled"); go.textContent = ft(a)+" Ft adományozása"; }
+};
+$("amts").innerHTML = amounts.map(a => `<button type="button" data-a="${a}" aria-pressed="false">${ft(a)} Ft</button>`).join("");
+$("amts").addEventListener("click", e => { const b=e.target.closest("button"); if(b){ $("own").value=""; setAmt(+b.dataset.a); } });
+$("own").addEventListener("input", e => { const v=+e.target.value; if(v>0) setAmt(v); });
+$("go").addEventListener("click", e => { if(!DONATELY_URL) e.preventDefault(); });
+setAmt(5000);
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
