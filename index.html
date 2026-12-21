@@ -560,7 +560,19 @@ img{height:auto}
 a.k{text-decoration:none;color:inherit;display:block;transition:background .15s}
 a.k strong{transition:color .15s}
 a.k:hover strong,a.k:focus-visible strong{color:var(--p700);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
-@media (min-width:1001px){#ev .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 80px;align-items:start}#ev h2{grid-column:1/-1}#ev .lead{grid-column:1;margin-bottom:0}#ev .eln{grid-column:2;margin-top:0;padding-top:0;border-top:0;max-width:none}}
+@media (min-width:1001px){
+#ev .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;gap:0 72px;align-items:start}
+#ev h2{grid-column:1;grid-row:1;margin-top:8px}
+#ev .lead{grid-column:1;grid-row:2;margin-bottom:0}
+#ev .eln{grid-column:2;grid-row:1/span 2;margin:0;padding:44px 48px 40px;border:0;border-radius:var(--r);background:var(--g100);max-width:none;position:relative}
+#ev .eln{border-left:4px solid var(--mint)}
+#ev .eln blockquote{font-size:22px;line-height:1.5;margin-bottom:32px}
+#ev .eln-by{padding-top:24px;border-top:1px solid #D6DADD}
+#ev .eln-by img{background:none}
+}
+#ev .eln-by,#ev .eln-by *{border-bottom:0!important;box-shadow:none}
+#ev .eln-by{border-bottom:0!important}
+
 </style>
 </head>
 <body>
