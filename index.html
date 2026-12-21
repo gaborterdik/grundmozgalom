@@ -543,6 +543,14 @@ img{height:auto}
 .dg2{margin-top:56px;padding-top:48px;border-top:1px solid var(--line)}
 .dg2 p{color:var(--g600);margin-bottom:14px;max-width:62ch}
 @media (max-width:640px){.dg2{margin-top:40px;padding-top:36px}}
+.dg{grid-template-columns:minmax(0,1fr) minmax(0,520px)}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.phones figure{margin:0;text-align:center}
+.phones img{width:100%;height:auto;aspect-ratio:9/17;object-fit:cover;object-position:top;border-radius:22px;box-shadow:0 18px 36px rgba(22,27,33,.16)}
+.phones figcaption{font-size:14px;color:var(--g500);margin-top:12px}
+.dg2{display:block}
+@media (max-width:1000px){.dg{grid-template-columns:1fr}.phones{max-width:520px;margin:8px auto 0}}
+@media (max-width:640px){.phones{gap:12px}.phones img{border-radius:16px}.phones figcaption{font-size:13px}}
 </style>
 </head>
 <body>
@@ -752,7 +760,10 @@ img{height:auto}
         <p>Pályáik így láthatóvá és foglalhatóvá váltak, az üzemeltetők pedig jobban ki tudják használni a szabad idősávokat. A rendszerben megtalálható például a Miskolci Egyetem két műfüves pályája, az Ifjúsági műfüves sportpálya és az ingyenesen használható Honvéd Papp József sporttelep.</p>
       </div>
     </div>
-    <figure><img decoding="async" width="520" height="950" loading="lazy" src="digitalis/app-palyak.webp" srcset="digitalis/app-palyak-800.webp 800w, digitalis/app-palyak.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="A GRUND rendszer pályakereső nézete miskolci pályákkal és árakkal"><figcaption>A pályakereső nézet a rendszerben</figcaption></figure>
+    <div class="phones">
+      <figure><img decoding="async" width="520" height="950" loading="lazy" src="digitalis/app-palyak.webp" srcset="digitalis/app-palyak-800.webp 800w, digitalis/app-palyak.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="A GRUND rendszer pályakereső nézete miskolci pályákkal és árakkal"><figcaption>Miskolci pályák</figcaption></figure>
+      <figure><img decoding="async" loading="lazy" width="781" height="1600" src="digitalis/app-orszagos.webp" alt="A GRUND rendszer országos nézete MKOSZ kosárlabdapályákkal Győrben, Hatvanban, Hódmezővásárhelyen és Kaposváron"><figcaption>MKOSZ-pályák országszerte</figcaption></figure>
+    </div>
   </div>
 
   <div class="dg dg2">
@@ -762,7 +773,6 @@ img{height:auto}
       <p>A cél, hogy a szabadtéri kosárpályák megteljenek játékosokkal, igazolt és amatőr sportolókkal egyaránt: a pályák listázása mellett meccseket lehet meghirdetni és játszótársat találni.</p>
       <a class="attb attb2" href="https://mkosz.hu/hir/77336/az-amator-kozossegi-kosarlabdaert-partneri-egyuttmukodest-kotott-a-magyar-kosarlabdazok-orszagos-szovetsege-es-a-grund-sport-tech" target="_blank" rel="noopener">Cikk: MKOSZ ↗</a>
     </div>
-    <figure><img decoding="async" loading="lazy" width="781" height="1600" src="digitalis/app-orszagos.webp" alt="A GRUND rendszer országos nézete MKOSZ kosárlabdapályákkal Győrben, Hatvanban, Hódmezővásárhelyen és Kaposváron"><figcaption>MKOSZ-pályák a rendszerben, országszerte</figcaption></figure>
   </div>
 </div></section>
 
