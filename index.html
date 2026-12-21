@@ -551,6 +551,12 @@ img{height:auto}
 .dg2{display:block}
 @media (max-width:1000px){.dg{grid-template-columns:1fr}.phones{max-width:520px;margin:8px auto 0}}
 @media (max-width:640px){.phones{gap:12px}.phones img{border-radius:16px}.phones figcaption{font-size:13px}}
+.partners{background:#fff;border-bottom:1px solid var(--line);padding:28px 0 32px}
+.partners .lbl{text-align:center;margin-bottom:22px;color:var(--g500)}
+.partners ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:20px clamp(24px,3vw,40px)}
+.partners img{height:var(--h);width:auto;opacity:.62;transition:opacity .2s}
+.partners li:hover img{opacity:1}
+@media (max-width:640px){.partners{padding:22px 0 26px}.partners ul{gap:18px 28px}.partners img{height:calc(var(--h) * .72)}}
 </style>
 </head>
 <body>
@@ -580,6 +586,13 @@ img{height:auto}
   <div class="k"><strong>Sportkataszter</strong><span>városi pályák feltérképezése, drónfotózás</span></div>
   <div class="k"><strong>Koncepciótervek</strong><span>újragondolt városi létesítmények</span></div>
 </div></section>
+<section class="partners" aria-label="Partnereink">
+  <div class="wrap">
+    <p class="lbl">Partnereink, akik segítették a munkánkat</p>
+    <ul><li><img src="partnerek/mkosz.png" alt="Magyar Kosárlabdázók Országos Szövetsége (MKOSZ)" title="Magyar Kosárlabdázók Országos Szövetsége (MKOSZ)" style="--h:22px" decoding="async"></li><li><img src="partnerek/telekom.png" alt="Telekom" title="Telekom" style="--h:38px" decoding="async"></li><li><img src="partnerek/biotechusa-charity.png" alt="BioTechUSA Charity" title="BioTechUSA Charity" style="--h:34px" decoding="async"></li><li><img src="partnerek/swiss.png" alt="Swiss Laboratory" title="Swiss Laboratory" style="--h:36px" decoding="async"></li><li><img src="partnerek/miskolc.png" alt="Miskolc Megyei Jogú Város" title="Miskolc Megyei Jogú Város" style="--h:34px" decoding="async"></li><li><img src="partnerek/miskolci-egyetem.png" alt="Miskolci Egyetem" title="Miskolci Egyetem" style="--h:42px" decoding="async"></li><li><img src="partnerek/meafc.png" alt="MEAFC" title="MEAFC" style="--h:32px" decoding="async"></li></ul>
+  </div>
+</section>
+
 
 <section class="band floorsec" id="ev"><div class="wrap">
   <h2>2026: a pilotprogram éve</h2>
