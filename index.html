@@ -557,6 +557,10 @@ img{height:auto}
 .partners img{height:var(--h);width:auto;opacity:.85;transition:opacity .2s}
 .partners li:hover img{opacity:1}
 @media (max-width:640px){.partners{padding:22px 0 26px}.partners ul{gap:18px 28px}.partners img{height:calc(var(--h) * .72)}}
+a.k{text-decoration:none;color:inherit;display:block;transition:background .15s}
+a.k strong{transition:color .15s}
+a.k:hover strong,a.k:focus-visible strong{color:var(--p700);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+@media (min-width:1001px){#ev .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 80px;align-items:start}#ev h2{grid-column:1/-1}#ev .lead{grid-column:1;margin-bottom:0}#ev .eln{grid-column:2;margin-top:0;padding-top:0;border-top:0;max-width:none}}
 </style>
 </head>
 <body>
@@ -581,10 +585,10 @@ img{height:auto}
 </header>
 
 <section class="kpis" aria-label="A 2026-os év számokban"><div class="krow">
-  <div class="k"><strong>20+</strong><span>közösségi sportesemény</span></div>
-  <div class="k"><strong>Digitális rendszer</strong><span>városi pályák egy helyen, láthatóan és foglalhatóan</span></div>
-  <div class="k"><strong>Sportkataszter</strong><span>városi pályák feltérképezése, drónfotózás</span></div>
-  <div class="k"><strong>Koncepciótervek</strong><span>újragondolt városi létesítmények</span></div>
+  <a class="k" href="#kepek"><strong>20+</strong><span>közösségi sportesemény</span></a>
+  <a class="k" href="#digitalis"><strong>Digitális rendszer</strong><span>városi pályák egy helyen, láthatóan és foglalhatóan</span></a>
+  <a class="k" href="#palyak"><strong>Sportkataszter</strong><span>városi pályák feltérképezése, drónfotózás</span></a>
+  <a class="k" href="#javaslat"><strong>Koncepciótervek</strong><span>újragondolt városi létesítmények</span></a>
 </div></section>
 <section class="partners" aria-label="Partnereink">
   <div class="wrap">
@@ -597,12 +601,6 @@ img{height:auto}
 <section class="band floorsec" id="ev"><div class="wrap">
   <h2>2026: a pilotprogram éve</h2>
   <p class="lead">2026 a tanulás és a megértés éve volt. Lefektettük egy új városi sportrendszer alapjait, amely a mai kor kérdéseire ad választ: hogyan lehet újraértelmezni a közösségi, szabadidős sportot egy városban. Ezen az oldalon a programjaink mellett a teljes 2026-os pénzügyi elszámolásunkat is közzétesszük, hogy minden támogatónk és partnerünk lássa, mi történt a munkájával és a pénzével.</p>
-  <nav class="chips" aria-label="Az év fő területei">
-    <a href="#kepek"><b>Közösség</b><span>ingyenes események minden korosztálynak</span></a>
-    <a href="#palyak"><b>Sportkataszter</b><span>pályák feltérképezése, drónfotózás</span></a>
-    <a href="#javaslat"><b>Újragondolt terek</b><span>koncepciótervek a meglévő létesítményekre</span></a>
-    <a href="#digitalis"><b>Digitális támogatás</b><span>a városi pályák egy helyen, foglalhatóan</span></a>
-  </nav>
 
   <div class="eln">
     <p class="lbl">Az elnök szavai</p>
