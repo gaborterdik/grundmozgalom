@@ -848,7 +848,7 @@ img{height:auto}
   <div>
     <h2>Legyen 2027&#8209;ben is grund</h2>
     <p class="lead">2027-ben az 50. DG Kupán digitális partnerként veszünk részt, új szemlélettel indítunk városi amatőr bajnokságokat, és elindítjuk a közösségi pályák örökbefogadását és felújítását. Ehhez a közösség támogatására is számítunk.</p>
-    <p>Az adományokat a Donately biztonságos fizetési oldalán fogadjuk, közvetlenül a GRUND Mozgalom Egyesület javára. Az adományokat a közösségi események, a táborok, valamint a közösségi pályák felmérésének és felújításának költségeire fordítjuk, és a következő beszámolóban ugyanilyen nyíltan elszámolunk velük.</p>
+    <p>Az adományokat a Donably magyar adománygyűjtő oldalán fogadjuk, forintban és bankkártyával (Barion), közvetlenül a GRUND Mozgalom Egyesület javára. Az adományokat a közösségi események, a táborok, valamint a közösségi pályák felmérésének és felújításának költségeire fordítjuk, és a következő beszámolóban ugyanilyen nyíltan elszámolunk velük.</p>
   </div>
   <div class="don">
     <h3 style="margin:0">Választható összeg</h3>
@@ -856,8 +856,8 @@ img{height:auto}
     <label for="own">Egyedi összeg (Ft)</label>
     <input type="number" id="own" min="500" step="500" inputmode="numeric" placeholder="pl. 15000">
     <p class="what" id="what"></p>
-    <a class="go" id="go" href="#tamogass" aria-disabled="true">Adományozás</a>
-    <small>A gomb a Donately kampányoldalát nyitja meg új lapon.</small>
+    <a class="go" id="go" href="#tamogass" aria-disabled="true">Az adományoldal hamarosan indul</a>
+    <small>A gomb a GRUND Donably-oldalát nyitja meg új lapon, ott adhatod meg véglegesen az összeget.</small>
   </div>
 </div></section>
 
@@ -881,7 +881,7 @@ img{height:auto}
 {
 /* === SZERKESZTHETŐ ADATOK ===
    null = "adat feltöltés alatt". Számokat forintban / darabban írj be. */
-const DONATELY_URL = ""; // pl. "https://www.donately.com/grund/..." – a kampányoldal linkje
+const DONABLY_URL = ""; // pl. "https://www.donably.com/grundmozgalom" – a GRUND Donably-csatornájának linkje
 
 const timeline = [
   {d:"2026", t:"Városi sportkataszter digitalizálása", p:"A miskolci sportpályák feltérképezése, adatlapjainak elkészítése és drónfotózása.", pics:1},
@@ -972,12 +972,12 @@ const setAmt = a => {
   document.querySelectorAll("#amts button").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.a===a)));
   $("what").textContent = a>0 ? ft(a)+" Ft: "+impactOf(a) : "";
   const go = $("go");
-  if (DONATELY_URL) { go.href = DONATELY_URL; go.target = "_blank"; go.rel = "noopener"; go.removeAttribute("aria-disabled"); go.textContent = ft(a)+" Ft adományozása"; }
+  if (DONABLY_URL) { go.href = DONABLY_URL; go.target = "_blank"; go.rel = "noopener"; go.removeAttribute("aria-disabled"); go.textContent = "Tovább az adományozáshoz ("+ft(a)+" Ft)"; }
 };
 $("amts").innerHTML = amounts.map(a => `<button type="button" data-a="${a}" aria-pressed="false">${ft(a)} Ft</button>`).join("");
 $("amts").addEventListener("click", e => { const b=e.target.closest("button"); if(b){ $("own").value=""; setAmt(+b.dataset.a); } });
 $("own").addEventListener("input", e => { const v=+e.target.value; if(v>0) setAmt(v); });
-$("go").addEventListener("click", e => { if(!DONATELY_URL) e.preventDefault(); });
+$("go").addEventListener("click", e => { if(!DONABLY_URL) e.preventDefault(); });
 setAmt(5000);
 }
 </script>
