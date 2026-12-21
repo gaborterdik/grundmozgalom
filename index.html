@@ -636,6 +636,27 @@ small{font-size:12px}
 }
 .hero-p strong{display:block;color:#fff;font-weight:600;margin-bottom:4px}
 @media (max-width:640px){.pk-v1{max-width:300px;width:100%;justify-self:center;margin-inline:auto;aspect-ratio:4/3}}
+
+/* === Pénzügyi egyenleg: mobilon egymás alatt === */
+@media (max-width:640px){
+ .bal{grid-template-columns:1fr}
+ .bal div,.bal div:nth-child(3){border-left:0}
+ .bal div+div{border-top:1px solid var(--line)}
+ .bal div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 18px}
+ .bal span{margin-bottom:0}
+ .bal b{font-size:20px}
+}
+
+/* === Pulzáló zöld pöttyök === */
+@keyframes gpulse{from{box-shadow:0 0 4px 0 rgba(83,209,131,.35)}to{box-shadow:0 0 8px 1px rgba(83,209,131,.6)}}
+@keyframes gpulse-tl{from{box-shadow:0 0 0 4px var(--g100),0 0 6px 4px rgba(83,209,131,.3)}to{box-shadow:0 0 0 4px var(--g100),0 0 10px 5px rgba(83,209,131,.55)}}
+.hzl li::before,.dgl li::before,.tan-proof li::before{animation:gpulse 3.5s ease-in-out infinite alternate}
+.hzl li:nth-child(2)::before,.dgl li:nth-child(2)::before,.tan-proof li:nth-child(2)::before{animation-delay:.6s}
+.hzl li:nth-child(3)::before,.dgl li:nth-child(3)::before,.tan-proof li:nth-child(3)::before{animation-delay:1.2s}
+.hzl li:nth-child(4)::before,.dgl li:nth-child(4)::before{animation-delay:1.8s}
+.tl li:not(.next) .dot{animation:gpulse-tl 3.5s ease-in-out infinite alternate}
+.tl li:nth-child(even):not(.next) .dot{animation-delay:1.3s}
+@media (prefers-reduced-motion:reduce){.hzl li::before,.dgl li::before,.tan-proof li::before,.tl .dot{animation:none}}
 </style>
 </head>
 <body>
@@ -678,7 +699,7 @@ small{font-size:12px}
   <p class="lead">2026 a tanulás és a megértés éve volt. Lefektettük egy új városi sportrendszer alapjait, amely a mai kor kérdéseire ad választ: hogyan lehet újraértelmezni a közösségi, szabadidős sportot egy városban. Ezen az oldalon a programjaink mellett a teljes 2026-os pénzügyi elszámolásunkat is közzétesszük, hogy minden támogatónk és partnerünk lássa, mi történt a munkájával és a pénzével.</p>
 
   <div class="eln">
-    <blockquote>„Gyerekként a grundon tanultunk meg játszani, csapatot választani és egymásra figyelni. Ezeket a pályákat ma is ott találjuk a lakótelepek között, csak senki nem hívja oda az embereket. 2026-ban megmutattuk, hogy egy szervezővel, egy kis zenével és nyitott alkalmakkal újra megtelnek. Köszönjük mindenkinek, aki velünk tartott, támogatott vagy beállt egy meccsre.”</blockquote>
+    <blockquote>„Gyerekként a grundon tanultunk meg játszani, csapatot választani és egymásra figyelni. Hiszem, hogy a grund a belépő a sportba: itt szeret bele valaki a játékba, és itt tanulja meg, milyen csapatban játszani és kiállni a másikért. Ebből lesz az amatőr sportoló, aki hétvégénként pályára áll, és a szurkoló, aki megtölti a lelátót. Ettől alakulnak ki az erős helyi közösségek, és erre épül a profi sport is. Ezeket a pályákat ma is ott találjuk a lakótelepek között, csak senki nem hívja oda az embereket. 2026-ban megmutattuk, hogy egy szervezővel, egy kis zenével és nyitott alkalmakkal újra megtelnek. Köszönjük mindenkinek, aki velünk tartott, támogatott vagy beállt egy meccsre.”</blockquote>
     <div class="eln-by">
       <img src="kepek/elnok-fej.png" alt="Terdik Gábor portréja" width="320" height="320">
       <p><b>Terdik Gábor</b><span>elnök, GRUND Mozgalom Egyesület</span></p>
@@ -832,11 +853,16 @@ small{font-size:12px}
   <div class="dg">
     <div>
       <p class="lead">A Grund Sport Tech Kft. digitális rendszert hozott létre, hogy a városi sport elérhetőbb és átláthatóbb legyen.</p>
+      <p class="lbl" style="margin-bottom:14px">Pályát találsz</p>
       <ul class="dgl">
         <li><b>Egy helyen kereshető:</b> a miskolci pályák helyszín, sportág és időpont szerint.</li>
         <li><b>Átlátható:</b> minden pályánál látszik az ár, vagy az, hogy ingyenesen használható.</li>
         <li><b>Közvetlenül foglalható:</b> telefonálás és papírnaptár helyett néhány kattintással.</li>
-        <li><b>Egymás mellett:</b> az ingyenes közösségi grundok és a bérelhető pályák.</li>
+      </ul>
+      <p class="lbl" style="margin:28px 0 14px">Közösséget építesz</p>
+      <ul class="dgl">
+        <li><b>Eseményszervezés:</b> a baráti meccsektől a versenyekig.</li>
+        <li><b>Saját csapat, saját közösség:</b> létrehozhatod a csapatodat vagy közösségedet, és meghívhatod a társaidat.</li>
       </ul>
       <div class="dgp">
         <h3>Üzemeltetési partnerség</h3>
@@ -917,7 +943,7 @@ small{font-size:12px}
 <section class="band floorsec" id="tamogass"><div class="wrap">
   <div>
     <h2>Legyen 2027&#8209;ben is grund</h2>
-    <p class="lead">2027-ben az 50. DG Kupán digitális partnerként veszünk részt, új szemlélettel indítunk városi amatőr bajnokságokat, és elindítjuk a köztéri pályák örökbefogadását és felújítását. Ehhez a közösség támogatására is számítunk.</p>
+    <p class="lead">2027-ben folytatjuk: az 50. DG Kupán digitális partnerként veszünk részt, új szemlélettel indítunk városi amatőr bajnokságokat, és elindítjuk a köztéri pályák örökbefogadását és felújítását. Ez csak veletek együtt sikerülhet. Ha hozzájárulsz, te is segítesz, hogy jövőre még több pálya teljen meg élettel. Köszönjük, hogy velünk tartasz!</p>
     <p>Az adományokat a Donably magyar adománygyűjtő oldalán fogadjuk, forintban és bankkártyával (Barion), közvetlenül a GRUND Mozgalom Egyesület javára. Az adományokat a közösségi események, a táborok, valamint a közösségi pályák felmérésének és felújításának költségeire fordítjuk, és a következő beszámolóban ugyanilyen nyíltan elszámolunk velük.</p>
   </div>
   <div class="don">
