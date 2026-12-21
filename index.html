@@ -540,6 +540,9 @@ img{height:auto}
 .band h2:has(+ :not(.lead)){margin-bottom:32px}
 @media (max-width:640px){.band h2:has(+ :not(.lead)){margin-bottom:24px}}
 .floorsec>.wrap>h2:first-child,.floorsec>.wrap>.lbl:first-child{margin-top:0}
+.dg2{margin-top:56px;padding-top:48px;border-top:1px solid var(--line)}
+.dg2 p{color:var(--g600);margin-bottom:14px;max-width:62ch}
+@media (max-width:640px){.dg2{margin-top:40px;padding-top:36px}}
 </style>
 </head>
 <body>
@@ -751,6 +754,16 @@ img{height:auto}
     </div>
     <figure><img decoding="async" width="520" height="950" loading="lazy" src="digitalis/app-palyak.webp" srcset="digitalis/app-palyak-800.webp 800w, digitalis/app-palyak.webp 1600w" sizes="(max-width:640px) 100vw, 60vw" alt="A GRUND rendszer pályakereső nézete miskolci pályákkal és árakkal"><figcaption>A pályakereső nézet a rendszerben</figcaption></figure>
   </div>
+
+  <div class="dg dg2">
+    <div>
+      <h3 class="gh">Országos pályakataszter az MKOSZ-szal</h3>
+      <p>Az MKOSZ-szal kötött együttműködés keretében a rendszer túllépett Miskolcon: a szövetség szabadtéri kosárlabdapályái országos kataszterként kerültek be, Győrtől Hatvanon és Hódmezővásárhelyen át Kaposvárig. A pályák helyszínnel, fotóval és használati feltételekkel, a legtöbbjük ingyenesen kereshető.</p>
+      <p>A cél, hogy a szabadtéri kosárpályák megteljenek játékosokkal, igazolt és amatőr sportolókkal egyaránt: a pályák listázása mellett meccseket lehet meghirdetni és játszótársat találni.</p>
+      <a class="attb attb2" href="https://mkosz.hu/hir/77336/az-amator-kozossegi-kosarlabdaert-partneri-egyuttmukodest-kotott-a-magyar-kosarlabdazok-orszagos-szovetsege-es-a-grund-sport-tech" target="_blank" rel="noopener">Cikk: MKOSZ ↗</a>
+    </div>
+    <figure><img decoding="async" loading="lazy" width="781" height="1600" src="digitalis/app-orszagos.webp" alt="A GRUND rendszer országos nézete MKOSZ kosárlabdapályákkal Győrben, Hatvanban, Hódmezővásárhelyen és Kaposváron"><figcaption>MKOSZ-pályák a rendszerben, országszerte</figcaption></figure>
+  </div>
 </div></section>
 
 <section class="band floorsec" id="javaslat"><div class="wrap">
@@ -853,7 +866,7 @@ const timeline = [
   {d:"2026", t:"Digitális rendszer és üzemeltetési partnerség", p:"A Grund Sport Tech Kft. digitális rendszert hozott létre a városi pályák kereséséhez és foglalásához, és díjmentesen biztosította a Miskolci Egyetemnek, a Miskolci Sportcentrum Kft.-nek és a Miskolci Szabadidőközpontnak.", link:["#digitalis","Bővebben a digitális rendszerről"]},
   {d:"júl. 6–10.", t:"Flow Camp kosárlabdatábor, Tiszafüred", press:["https://mkosz.hu/hir/77058/a-hosszu-tavu-fejlodes-kulcsa-a-mentalis-jollet-masodik-alkalommal-rendezik-meg-a-flow-camp-et","Cikk: MKOSZ"], p:"Aho Nina és Kányási Veronika nyári kosárlabdatáborának szervezői hátterét a GRUND biztosította, a 2025-ös tábor után ismét: 13–16 éves lányok táboroztak a Tisza-tó partján, az Albatrosz Kempingben. Partnereink: BioTechUSA és Telekom."},
   {d:"júl. 25 – aug. 29.", t:"Grund Piknik a Népkertben", press:["https://minap.hu/miskolc/2026/07/26/sporttal-es-piknikhangulattal-telt-meg-nepkert","Cikk: minap.hu"], p:"Hat szombat, 16 és 20 óra között: nyitóhétvége, kosárlabdahét, Céges Kupa, Városrészek Kupája, családi hét, szezonzáró. Az első alkalomra több mint 40 gyerek jött el, a szülők közül is sokan beálltak játszani. A szabadtéri pilatesen a New Pilates by AD instruktoraival egy-egy alkalommal 20-an mozogtak."},
-  {d:"2026 augusztus", t:"MKOSZ együttműködés", p:"Szakmai megállapodás a Magyar Kosárlabdázók Országos Szövetségével. A közös együttműködési ajánlat a szövetség tagklubjaihoz jutott el.", doc:"mkosz"},
+  {d:"2026 augusztus", t:"MKOSZ együttműködés", p:"Szakmai megállapodás a Magyar Kosárlabdázók Országos Szövetségével. Az együttműködés keretében a szövetség szabadtéri kosárlabdapályái országos pályakataszterként kerültek be a digitális rendszerbe, a közös ajánlat pedig a tagklubokhoz is eljutott.", doc:"mkosz", press:["https://mkosz.hu/hir/77336/az-amator-kozossegi-kosarlabdaert-partneri-egyuttmukodest-kotott-a-magyar-kosarlabdazok-orszagos-szovetsege-es-a-grund-sport-tech","Cikk: MKOSZ"]},
   {d:"szept. 25–26.", t:"Városi Egészségnap és MBEK Streetball Kupa", press:["https://minap.hu/miskolc/2026/09/25/folytatodik-sikerprojekt-ujra-kozossegi-munka-koltozik-miskolci-belvarosba","Cikk: minap.hu"], p:"Pénteken az Egészségnapon a fiatalok kosárlabdáztak a belvárosban, szombaton 3×3-as streetball tornát rendeztünk a Szent István téren az MBEK, a MEAFC és Miskolc Megyei Jogú Város Önkormányzata közreműködésével."},
   {d:"okt. 23.", t:"Régi idők focija: zárult a miskolci pilot", p:"Nosztalgia sportnap az Újdiósgyőri Sport Clubbal a Torontáli utcában. Ezzel a nappal zárult a GRUND 532 napos miskolci pilotprogramja."},
   {d:"2026", t:"Partnerrendezvények", p:"Partnerként vettünk részt a Parkban Tali, az Aktív+ és a Népkerti Sport Party programjain."},
