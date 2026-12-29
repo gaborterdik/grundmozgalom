@@ -251,6 +251,14 @@ footer.band{background:var(--g800);color:var(--g400);padding-block:56px;border-t
 footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 footer b{display:block;color:#fff;font-weight:600;margin-bottom:8px}
 footer p{font-size:16px;line-height:1.5}
+.ftech a{display:inline-flex;align-items:center;padding:16px 20px;border:1px solid rgba(83,209,131,.45);border-radius:var(--r);background:rgba(83,209,131,.06);transition:background .2s,border-color .2s}
+.ftech a:hover{background:rgba(83,209,131,.12);border-color:var(--mint)}
+.ftech img{height:24px;width:auto}
+.flogos,.fcopy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-top:28px}
+.flogos .lbl{display:block;color:var(--g400);margin-bottom:18px}
+.flogos ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px}
+.flogos img{height:calc(var(--h) * .8);width:auto;opacity:.7}
+.fcopy{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:13px;padding-top:20px}
 
 /* MELLÉKLET-NÉZŐ */
 #att{position:fixed;inset:0;z-index:50;background:rgba(12,16,20,.94);display:none;flex-direction:column;padding:max(16px,2vw)}
@@ -707,7 +715,7 @@ small{font-size:12px}
 <section class="partners" aria-label="Partnereink">
   <div class="wrap">
     <p class="lbl">Partnereink, akik segítették a munkánkat</p>
-    <ul><li><img src="partnerek/mkosz.png" alt="Magyar Kosárlabdázók Országos Szövetsége (MKOSZ)" title="Magyar Kosárlabdázók Országos Szövetsége (MKOSZ)" style="--h:18px" decoding="async"></li><li><img src="partnerek/telekom.png" alt="Telekom" title="Telekom" style="--h:30px" decoding="async"></li><li><img src="partnerek/biotechusa-charity.png" alt="BioTechUSA Charity" title="BioTechUSA Charity" style="--h:27px" decoding="async"></li><li><img src="partnerek/swiss.png" alt="Swiss Laboratory" title="Swiss Laboratory" style="--h:29px" decoding="async"></li><li><img src="partnerek/miskolc.png" alt="Miskolc Megyei Jogú Város" title="Miskolc Megyei Jogú Város" style="--h:27px" decoding="async"></li><li><img src="partnerek/miskolci-egyetem.png" alt="Miskolci Egyetem" title="Miskolci Egyetem" style="--h:34px" decoding="async"></li><li><img src="partnerek/meafc.png" alt="MEAFC" title="MEAFC" style="--h:26px" decoding="async"></li><li><a href="https://ineedmana.io" target="_blank" rel="noopener"><img src="partnerek/mana.png" alt="Mana Digital" title="Mana Digital" style="--h:20px" decoding="async"></a></li></ul>
+    <ul><li><img src="partnerek/mkosz.png" alt="Magyar Kosárlabdázók Országos Szövetsége (MKOSZ)" title="Magyar Kosárlabdázók Országos Szövetsége (MKOSZ)" style="--h:18px" decoding="async"></li><li><img src="partnerek/telekom.png" alt="Telekom" title="Telekom" style="--h:30px" decoding="async"></li><li><img src="partnerek/biotechusa-charity.png" alt="BioTechUSA Charity" title="BioTechUSA Charity" style="--h:27px" decoding="async"></li><li><img src="partnerek/swiss.png" alt="Swiss Laboratory" title="Swiss Laboratory" style="--h:29px" decoding="async"></li><li><img src="partnerek/miskolc.png" alt="Miskolc Megyei Jogú Város" title="Miskolc Megyei Jogú Város" style="--h:27px" decoding="async"></li><li><img src="partnerek/miskolci-egyetem.png" alt="Miskolci Egyetem" title="Miskolci Egyetem" style="--h:34px" decoding="async"></li><li><img src="partnerek/meafc.png" alt="MEAFC" title="MEAFC" style="--h:26px" decoding="async"></li><li><a href="https://ineedmana.io/?utm_source=grundmozgalom.hu&amp;utm_medium=referral&amp;utm_campaign=grund_partner&amp;utm_content=partnersor" target="_blank" rel="noopener"><img src="partnerek/mana.png" alt="Mana Digital" title="Mana Digital" style="--h:20px" decoding="async"></a></li></ul>
   </div>
 </section>
 
@@ -979,7 +987,9 @@ small{font-size:12px}
 <footer class="band"><div class="wrap">
   <div><b>GRUND Mozgalom Egyesület</b><p>3501 Miskolc, Széchenyi István utca 51-3.<br>Adószám: 19405269-1-05</p></div>
   <div><b>Kapcsolat</b><p>Terdik Gábor, elnök<br>gabor.terdik@grund.gg</p></div>
-  <div><b>Partnereink 2026-ban</b><p>Miskolc MJV Önkormányzata · MKOSZ · Telekom · BioTechUSA Charity · Swiss Laboratory · Miskolci Egyetem · MEAFC</p><p style="margin-top:10px;font-size:12px">Az oldal adatai 2026. december 19-i állapotot tükröznek.</p></div>
+  <div class="ftech"><b>Technológiai partner</b><a href="https://ineedmana.io/?utm_source=grundmozgalom.hu&amp;utm_medium=referral&amp;utm_campaign=grund_partner&amp;utm_content=footer" target="_blank" rel="noopener" aria-label="Mana Digital"><img src="partnerek/mana.png" alt="Mana Digital" loading="lazy"></a></div>
+  <div class="flogos"><span class="lbl">Partnereink 2026-ban</span><ul><li><img src="partnerek/mkosz.png" alt="MKOSZ" style="--h:18px" loading="lazy"></li><li><img src="partnerek/telekom.png" alt="Telekom" style="--h:30px" loading="lazy"></li><li><img src="partnerek/biotechusa-charity.png" alt="BioTechUSA Charity" style="--h:27px" loading="lazy"></li><li><img src="partnerek/swiss.png" alt="Swiss Laboratory" style="--h:29px" loading="lazy"></li><li><img src="partnerek/miskolc.png" alt="Miskolc Megyei Jogú Város" style="--h:27px" loading="lazy"></li><li><img src="partnerek/miskolci-egyetem.png" alt="Miskolci Egyetem" style="--h:34px" loading="lazy"></li><li><img src="partnerek/meafc.png" alt="MEAFC" style="--h:26px" loading="lazy"></li></ul></div>
+  <div class="fcopy"><span>© 2026 GRUND Mozgalom Egyesület. Minden jog fenntartva.</span><span>Az oldal adatai 2026. december 19-i állapotot tükröznek.</span></div>
 </div></footer>
 
 
